@@ -1,0 +1,10 @@
+{
+  "combined_fingerprint": "59f489038b60269cf350c33f5636ac7703028b8098119ef98bb1a8fe5820fee1",
+  "run_id": "seed_2099_cfg_8f11d6007bac",
+  "schema": "rulereveal-historical-witness-binding/1",
+  "seed_scientific_fingerprint": "3c80f455a623c51a91fb23919ed673efb754732df0910b535cad22c87c2afe62",
+  "split_csv_sha256": "efe828c0b831c72dc51c4cb03db3a698e0b51034e716ac2a43becf1310c38fb9",
+  "statement": "The historical tie witness is valid only against these scientific inputs. If any recorded value no longer matches the live artifacts, the witness must be rejected and re-validated; timestamp and packaging differences do not enter these values.",
+  "tie_structure_scientific_sha256": "e1fb7969ef7f83f25358dfaf90ebc59c2f32d3b075c1c4dd711ab655186dd2d1",
+  "witness_file_sha256": "d72ebe85d687cabc089095a67abc7626182649b3de4d351417170883e3ab0eb9"
+}

@@ -1,0 +1,127 @@
+{
+  "agent_ids": [
+    "DEMO-REF-REWARD-FOCUSED",
+    "DEMO-REF-RISK-AVERSE",
+    "DEMO-REF-COST-SENSITIVE",
+    "DEMO-REF-COMPLEMENTARITY-AWARE",
+    "DEMO-REF-EARLIEST-DEADLINE",
+    "DEMO-REF-REWARD-FIRST-SCHEDULING",
+    "DEMO-REF-LATENESS-AVERSE",
+    "DEMO-REF-SETUP-FAMILY-AWARE",
+    "DEMO-REF-STOCHASTIC-BASELINE",
+    "DEMO-REF-REWARD-NEAR-DUP",
+    "DEMO-REF-RISK-AVERSE-NEAR-DUP",
+    "DEMO-REF-COST-SENSITIVE-NEAR-DUP",
+    "DEMO-REF-COMPLEMENTARITY-NEAR-DUP",
+    "DEMO-REF-REWARD-COST-BLEND",
+    "DEMO-REF-STOCHASTIC-2",
+    "DEMO-REF-STOCHASTIC-3",
+    "DEMO-REF-STOCHASTIC-4",
+    "DEMO-REF-STOCHASTIC-5"
+  ],
+  "domains": {
+    "scheduling": {
+      "banks": {
+        "candidate": {
+          "actions_shape": [
+            18,
+            500
+          ],
+          "has_evaluation_actions": true,
+          "has_evaluation_deployment_regret": false,
+          "has_raw_regret": true,
+          "num_menus": 500,
+          "regret_shape": [
+            18,
+            500
+          ]
+        },
+        "matched_deployment": {
+          "actions_shape": [
+            18,
+            1000
+          ],
+          "has_evaluation_actions": false,
+          "has_evaluation_deployment_regret": true,
+          "has_raw_regret": true,
+          "num_menus": 1000,
+          "regret_shape": [
+            18,
+            1000
+          ]
+        },
+        "shifted_deployment": {
+          "actions_shape": [
+            18,
+            1000
+          ],
+          "has_evaluation_actions": false,
+          "has_evaluation_deployment_regret": true,
+          "has_raw_regret": true,
+          "num_menus": 1000,
+          "regret_shape": [
+            18,
+            1000
+          ]
+        }
+      },
+      "num_candidate_embedding_rows": 500
+    },
+    "subset": {
+      "banks": {
+        "candidate": {
+          "actions_shape": [
+            18,
+            500
+          ],
+          "has_evaluation_actions": true,
+          "has_evaluation_deployment_regret": false,
+          "has_raw_regret": true,
+          "num_menus": 500,
+          "regret_shape": [
+            18,
+            500
+          ]
+        },
+        "matched_deployment": {
+          "actions_shape": [
+            18,
+            1000
+          ],
+          "has_evaluation_actions": false,
+          "has_evaluation_deployment_regret": true,
+          "has_raw_regret": true,
+          "num_menus": 1000,
+          "regret_shape": [
+            18,
+            1000
+          ]
+        },
+        "shifted_deployment": {
+          "actions_shape": [
+            18,
+            1000
+          ],
+          "has_evaluation_actions": false,
+          "has_evaluation_deployment_regret": true,
+          "has_raw_regret": true,
+          "num_menus": 1000,
+          "regret_shape": [
+            18,
+            1000
+          ]
+        }
+      },
+      "num_candidate_embedding_rows": 500
+    }
+  },
+  "full_config_hash": "8f11d6007bac9374d14de170bfe78e29bce7b9c9907562691d1278b47af1d67e",
+  "generator_version": "3.0.0",
+  "has_agent_registry": true,
+  "has_heldout_predictions": false,
+  "legacy_held_out_agent_ids": [],
+  "num_agents": 18,
+  "requires_split_assignment": false,
+  "run_id": "seed_2099_cfg_8f11d6007bac",
+  "validated": true
+}

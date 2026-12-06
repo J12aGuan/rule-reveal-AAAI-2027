@@ -1,0 +1,49 @@
+agent_id,provider,model,persona,registry_status,stage,screening_menus_with_2_obs,screening_disagreements,disagreement_rate,passes_15pct,candidate_menus_observed,deployment_menus_observed,invalid_action_rate,recorded_reason
+LLM-claude-haiku-4-5-20251001-cost_min,Anthropic,claude-haiku-4-5-20251001,cost-v1,screening,failed_screening,20,5,0.25,False,20,0,0.2,inconsistent on screening (disagreement > 15%)
+LLM-claude-haiku-4-5-20251001-deliberative,Anthropic,claude-haiku-4-5-20251001,step_by_step-v1,screening,passed_screening_incomplete,20,0,0.0,True,500,250,1.0,invalid-action fallback on most cells
+LLM-claude-haiku-4-5-20251001-reward_max,Anthropic,claude-haiku-4-5-20251001,reward-v1,screening,passed_screening_incomplete,20,0,0.0,True,500,250,0.8948,invalid-action fallback on most cells
+LLM-claude-haiku-4-5-20251001-risk_averse,Anthropic,claude-haiku-4-5-20251001,risk-v1,screening,passed_screening_incomplete,20,0,0.0,True,500,250,0.9792,invalid-action fallback on most cells
+LLM-claude-haiku-4-5-20251001-satisficer,Anthropic,claude-haiku-4-5-20251001,satisficing-v1,final,final,20,0,0.0,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-claude-haiku-4-5-20251001-terse,Anthropic,claude-haiku-4-5-20251001,terse-v1,final,final,20,0,0.0,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-claude-opus-4-5-20251101-cost_min,Anthropic,claude-opus-4-5-20251101,cost-v1,screening,failed_screening,20,4,0.2,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-claude-opus-4-5-20251101-deliberative,Anthropic,claude-opus-4-5-20251101,step_by_step-v1,screening,passed_screening_incomplete,20,0,0.0,True,20,0,1.0,invalid-action fallback on most cells
+LLM-claude-opus-4-5-20251101-reward_max,Anthropic,claude-opus-4-5-20251101,reward-v1,screening,passed_screening_incomplete,20,1,0.05,True,500,0,0.7231,invalid-action fallback on most cells
+LLM-claude-opus-4-5-20251101-risk_averse,Anthropic,claude-opus-4-5-20251101,risk-v1,screening,passed_screening_incomplete,20,0,0.0,True,500,0,0.8346,invalid-action fallback on most cells
+LLM-claude-opus-4-5-20251101-satisficer,Anthropic,claude-opus-4-5-20251101,satisficing-v1,screening,passed_screening_incomplete,20,2,0.1,True,500,0,0.0019,"candidate pass complete, deployment banks not collected (below the 1,000-cell completeness bar)"
+LLM-claude-opus-4-5-20251101-terse,Anthropic,claude-opus-4-5-20251101,terse-v1,final,final,20,0,0.0,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-claude-sonnet-4-5-20250929-cost_min,Anthropic,claude-sonnet-4-5-20250929,cost-v1,screening,passed_screening_incomplete,20,1,0.05,True,73,0,0.0,"collection stopped after screening, no full pass"
+LLM-claude-sonnet-4-5-20250929-deliberative,Anthropic,claude-sonnet-4-5-20250929,step_by_step-v1,screening,passed_screening_incomplete,20,0,0.0,True,47,0,1.0,invalid-action fallback on most cells
+LLM-claude-sonnet-4-5-20250929-reward_max,Anthropic,claude-sonnet-4-5-20250929,reward-v1,screening,passed_screening_incomplete,20,3,0.15,True,47,0,0.4925,"collection stopped after screening, no full pass"
+LLM-claude-sonnet-4-5-20250929-risk_averse,Anthropic,claude-sonnet-4-5-20250929,risk-v1,screening,failed_screening,20,4,0.2,False,20,0,0.85,inconsistent on screening (disagreement > 15%)
+LLM-claude-sonnet-4-5-20250929-satisficer,Anthropic,claude-sonnet-4-5-20250929,satisficing-v1,screening,passed_screening_incomplete,20,3,0.15,True,500,0,0.0019,"candidate pass complete, deployment banks not collected (below the 1,000-cell completeness bar)"
+LLM-claude-sonnet-4-5-20250929-terse,Anthropic,claude-sonnet-4-5-20250929,terse-v1,final,final,20,0,0.0,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-non-reasoning-cost_min,xAI,grok-4.20-0309-non-reasoning,cost-v1,final,final,20,1,0.05,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-non-reasoning-deliberative,xAI,grok-4.20-0309-non-reasoning,step_by_step-v1,screening,failed_screening,20,4,0.2,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-grok-4.20-0309-non-reasoning-reward_max,xAI,grok-4.20-0309-non-reasoning,reward-v1,screening,failed_screening,20,4,0.2,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-grok-4.20-0309-non-reasoning-risk_averse,xAI,grok-4.20-0309-non-reasoning,risk-v1,final,final,20,1,0.05,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-non-reasoning-satisficer,xAI,grok-4.20-0309-non-reasoning,satisficing-v1,final,final,20,0,0.0,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-non-reasoning-terse,xAI,grok-4.20-0309-non-reasoning,terse-v1,final,final,20,3,0.15,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-reasoning-cost_min,xAI,grok-4.20-0309-reasoning,cost-v1,final,final,20,0,0.0,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-reasoning-deliberative,xAI,grok-4.20-0309-reasoning,step_by_step-v1,screening,failed_screening,20,5,0.25,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-grok-4.20-0309-reasoning-reward_max,xAI,grok-4.20-0309-reasoning,reward-v1,final,final,20,1,0.05,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-grok-4.20-0309-reasoning-risk_averse,xAI,grok-4.20-0309-reasoning,risk-v1,screening,failed_screening,20,6,0.3,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-grok-4.20-0309-reasoning-satisficer,xAI,grok-4.20-0309-reasoning,satisficing-v1,screening,failed_screening,20,8,0.4,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-grok-4.20-0309-reasoning-terse,xAI,grok-4.20-0309-reasoning,terse-v1,final,final,20,2,0.1,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-gpt-4.1-2025-04-14-cost_min,OpenAI,gpt-4.1-2025-04-14,cost-v1,screening,failed_screening,20,12,0.6,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4.1-2025-04-14-deliberative,OpenAI,gpt-4.1-2025-04-14,step_by_step-v1,final,final,20,2,0.1,True,500,500,0.8627,invalid-action fallback on most cells
+LLM-gpt-4.1-2025-04-14-reward_max,OpenAI,gpt-4.1-2025-04-14,reward-v1,screening,failed_screening,20,6,0.3,False,20,0,0.4,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4.1-2025-04-14-risk_averse,OpenAI,gpt-4.1-2025-04-14,risk-v1,screening,failed_screening,20,7,0.35,False,20,0,0.15,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4.1-2025-04-14-satisficer,OpenAI,gpt-4.1-2025-04-14,satisficing-v1,screening,failed_screening,20,4,0.2,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4.1-2025-04-14-terse,OpenAI,gpt-4.1-2025-04-14,terse-v1,final,final,20,3,0.15,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-gpt-4o-2024-08-06-cost_min,OpenAI,gpt-4o-2024-08-06,cost-v1,screening,failed_screening,20,4,0.2,False,20,0,0.025,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4o-2024-08-06-deliberative,OpenAI,gpt-4o-2024-08-06,step_by_step-v1,screening,failed_screening,20,7,0.35,False,20,0,0.45,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4o-2024-08-06-reward_max,OpenAI,gpt-4o-2024-08-06,reward-v1,screening,failed_screening,20,4,0.2,False,20,0,0.025,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4o-2024-08-06-risk_averse,OpenAI,gpt-4o-2024-08-06,risk-v1,screening,failed_screening,20,7,0.35,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4o-2024-08-06-satisficer,OpenAI,gpt-4o-2024-08-06,satisficing-v1,final,final,20,2,0.1,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-gpt-4o-2024-08-06-terse,OpenAI,gpt-4o-2024-08-06,terse-v1,screening,failed_screening,20,4,0.2,False,20,0,0.0,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4o-mini-2024-07-18-cost_min,OpenAI,gpt-4o-mini-2024-07-18,cost-v1,final,final,20,2,0.1,True,500,500,0.0,"complete 1,000-cell pass"
+LLM-gpt-4o-mini-2024-07-18-deliberative,OpenAI,gpt-4o-mini-2024-07-18,step_by_step-v1,final,final,20,3,0.15,True,500,500,0.8647,invalid-action fallback on most cells
+LLM-gpt-4o-mini-2024-07-18-reward_max,OpenAI,gpt-4o-mini-2024-07-18,reward-v1,screening,failed_screening,20,7,0.35,False,20,0,0.15,inconsistent on screening (disagreement > 15%)
+LLM-gpt-4o-mini-2024-07-18-risk_averse,OpenAI,gpt-4o-mini-2024-07-18,risk-v1,final,final,20,3,0.15,True,500,500,0.001,"complete 1,000-cell pass"
+LLM-gpt-4o-mini-2024-07-18-satisficer,OpenAI,gpt-4o-mini-2024-07-18,satisficing-v1,final,final,20,2,0.1,True,500,500,0.001,"complete 1,000-cell pass"
+LLM-gpt-4o-mini-2024-07-18-terse,OpenAI,gpt-4o-mini-2024-07-18,terse-v1,final,final,20,3,0.15,True,500,500,0.0,"complete 1,000-cell pass"

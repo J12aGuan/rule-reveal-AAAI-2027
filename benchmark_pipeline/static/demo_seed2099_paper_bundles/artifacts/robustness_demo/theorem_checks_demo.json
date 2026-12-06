@@ -1,0 +1,103 @@
+{
+  "data_source": "demo_synthetic",
+  "final_paper_eligible": false,
+  "score_equivalence": {
+    "check_name": "score_equivalence_construction",
+    "parameters": {
+      "budget": 5,
+      "cost": 0.5
+    },
+    "seed": null,
+    "expected_claim": "identical oracle-relative test regret on every menu, distinct action signatures on every menu, deployment regrets differing by exactly 1",
+    "observed_result": {
+      "identical_test_regret": true,
+      "signatures_differ_every_menu": true,
+      "deployment_regret_agent1": 0.0,
+      "deployment_regret_agent2": 1.0,
+      "deployment_regret_difference": 1.0
+    },
+    "passed": true,
+    "tolerance": 1e-12,
+    "implementation_version": "1",
+    "label": "computational check, not a proof"
+  },
+  "pairwise_characterization": {
+    "check_name": "pairwise_characterization",
+    "parameters": {
+      "num_agents": 4,
+      "num_menus": 8,
+      "epsilon": 0.3
+    },
+    "seed": 1,
+    "expected_claim": "a menu set S is epsilon-diagnostic iff every pair with deployment distance > epsilon is separated by S (Proposition 1)",
+    "observed_result": {
+      "configurations_checked": 256,
+      "violations": 0
+    },
+    "passed": true,
+    "tolerance": 0.0,
+    "implementation_version": "1",
+    "label": "computational check, not a proof"
+  },
+  "concentration_bound": {
+    "check_name": "concentration_bound_simulation",
+    "parameters": {
+      "num_agents": 6,
+      "num_menus_sampled": 200,
+      "delta": 0.05,
+      "num_trials": 100
+    },
+    "seed": 1,
+    "expected_claim": "max pairwise estimation error stays within eta_n(delta)=0.1265 in at least 95% of trials",
+    "observed_result": {
+      "eta": 0.12646076125834593,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "max_deviation_observed": 0.12445729976020536
+    },
+    "passed": true,
+    "tolerance": 0.02,
+    "implementation_version": "1",
+    "label": "computational check, not a proof"
+  },
+  "empirical_robustness_guarantee": {
+    "check_name": "empirical_robustness_guarantee",
+    "parameters": {
+      "num_agents": 5,
+      "num_menus": 6,
+      "budget": 2,
+      "delta": 0.05,
+      "num_trials": 30,
+      "k_g": 1.0
+    },
+    "seed": 1,
+    "expected_claim": "F(greedy on estimated weights) >= (1-1/e)*F(optimal on true weights) - beta, in every trial",
+    "observed_result": {
+      "beta": 0.5766311686273582,
+      "violations": 0,
+      "min_ratio_observed": 0.8882624637657517
+    },
+    "passed": true,
+    "tolerance": 1e-09,
+    "implementation_version": "1",
+    "label": "computational check, not a proof"
+  },
+  "conditional_out_of_library_bound": {
+    "check_name": "conditional_out_of_library_bound",
+    "parameters": {
+      "num_trials": 200,
+      "epsilon": 0.1,
+      "kappa": 0.05
+    },
+    "seed": 1,
+    "expected_claim": "average deployment regret difference stays within epsilon+kappa=0.1500 in every trial",
+    "observed_result": {
+      "violations": 0,
+      "max_observed_distance": 0.14573426882939347
+    },
+    "passed": true,
+    "tolerance": 1e-09,
+    "implementation_version": "1",
+    "label": "computational check, not a proof"
+  }
+}

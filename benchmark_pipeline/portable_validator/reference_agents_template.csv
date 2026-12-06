@@ -1,0 +1,5 @@
+agent_index,agent_id,agent_family,current_prior
+0,AGENT-001,linear,0.25
+1,AGENT-002,greedy,0.25
+2,AGENT-003,learned_policy,0.25
+3,AGENT-004,misweighted_objective,0.25

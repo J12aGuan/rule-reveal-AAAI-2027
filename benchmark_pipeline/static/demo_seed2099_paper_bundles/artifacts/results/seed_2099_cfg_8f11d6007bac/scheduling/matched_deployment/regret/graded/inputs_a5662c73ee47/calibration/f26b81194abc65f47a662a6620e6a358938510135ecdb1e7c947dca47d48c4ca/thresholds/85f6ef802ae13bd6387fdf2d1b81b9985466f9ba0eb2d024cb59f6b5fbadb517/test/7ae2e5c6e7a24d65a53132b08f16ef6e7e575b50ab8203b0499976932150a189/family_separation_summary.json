@@ -1,0 +1,7 @@
+{
+  "mean_novelty_difference": 0.625,
+  "outside_family_count": 4,
+  "outside_family_mean_novelty": 0.625,
+  "represented_family_count": 4,
+  "represented_family_mean_novelty": 0.0
+}

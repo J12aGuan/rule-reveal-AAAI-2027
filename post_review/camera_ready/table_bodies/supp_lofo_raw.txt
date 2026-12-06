@@ -1,0 +1,10 @@
+Subset & latent_threshold & matched & 12 & 104 & 0.0217 & 0.0027 & 0.0022 (10) & 5/12 & 0.0192 & 0.0234 & status=ok tau=0.125 cal=50 gt005=0.0 \\
+Subset & latent_threshold & shifted & 12 & 104 & 0.0438 & 0.0030 & 0.0040 (10) & 3/12 & 0.0667 & 0.0362 & status=ok tau=0.25 cal=50 gt005=3.0 \\
+Subset & linear_utility & matched & 44 & 24 & 0.0683 & 0.0024 & 0.0170 (10) & -- & -- & -- & status=insufficient_calibration_roster tau= cal=8 gt005=0.0 \\
+Subset & linear_utility & shifted & 44 & 24 & 0.0467 & 0.0026 & 0.0120 (10) & -- & -- & -- & status=insufficient_calibration_roster tau= cal=8 gt005=0.0 \\
+Scheduling & latent_threshold & matched & 9 & 104 & 0.1898 & 0.0001 & 0.0001 (10) & 1/9 & 0.0132 & 0.2119 & status=ok tau=0.25 cal=47 gt005=0.0 \\
+Scheduling & latent_threshold & shifted & 9 & 104 & 0.1816 & 0.0000 & 0.0000 (10) & 0/9 & -- & 0.1816 & status=ok tau=0.25 cal=47 gt005=0.0 \\
+Scheduling & learned_mlp & matched & 1 & 116 & 0.0001 & 0.0000 & 0.0000 (10) & 1/1 & 0.0001 & -- & status=ok tau=0.25 cal=55 gt005=0.0 \\
+Scheduling & learned_mlp & shifted & 1 & 116 & 0.0001 & 0.0000 & 0.0000 (10) & 1/1 & 0.0001 & -- & status=ok tau=0.125 cal=55 gt005=0.0 \\
+Scheduling & linear_utility & matched & 46 & 24 & 0.0550 & 0.0014 & 0.0245 (10) & 24/46 & 0.0023 & 0.1125 & status=ok tau=0.25 cal=10 gt005=0.0 \\
+Scheduling & linear_utility & shifted & 46 & 24 & 0.0324 & 0.0012 & 0.0187 (10) & 20/46 & 0.0010 & 0.0566 & status=ok tau=0.125 cal=10 gt005=0.0 \\

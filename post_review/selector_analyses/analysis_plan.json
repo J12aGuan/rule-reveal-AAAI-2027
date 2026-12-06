@@ -1,0 +1,30 @@
+{
+  "schema": "rulereveal-jiaming-analysis-plan/1",
+  "frozen_date": "2026-10-27",
+  "source_run_id": "seed_2099_cfg_8f11d6007bac",
+  "evidence_class": "A",
+  "status": "internal_pending_Park_policy_verification",
+  "primary": {
+    "domains": ["subset", "scheduling"],
+    "targets": ["matched_deployment", "shifted_deployment"],
+    "budgets_in_execution_order": [8, 4, 16],
+    "distance": "action",
+    "pair_weight_mode": "graded",
+    "selectors": ["rulereveal", "unweighted_disagreement", "random", "max_average_regret", "kcenter", "facility_location", "score_profile_coreset"],
+    "readouts": ["action_signature", "score_nn_l1"],
+    "null_predictor": "uniform_mean_reference_target_once_per_target",
+    "comparators": ["unweighted_disagreement", "score_profile_coreset"],
+    "random_draws": 100,
+    "random_generator": "numpy.random.PCG64",
+    "seed_recipe": "unsigned big endian first 8 bytes of SHA256 UTF8 20261027|task|domain|bank|replicate; no regime/readout/method",
+    "exact_budget": "pad zero-gain remainder in frozen candidate order, report count",
+    "new_primary_tie_realization": "current_default",
+    "readout_ties": "exact equality to minimum; uniform average over all tied reference means; scalar Python sum L1",
+    "populations": ["all_original_test", "represented_family_test", "original_outside_family_test"],
+    "missingness": "require common complete agents across all 500 candidate menus; no invented responses"
+  },
+  "j2": {"budget": 8, "folds": 2, "latent_template_halves": [500, 500], "paired_regimes": true, "average_absolute_errors_before_aggregation": true},
+  "j3": {"candidate_banks": ["full", "matched_origin", "shifted_origin"], "restriction_budget": 8, "mixture_lambda": [0, 0.25, 0.5, 0.75, 1], "mixture_budgets": [4, 8, 16], "distance": "action"},
+  "j4": {"tolerances": [0.025, 0.05, 0.1], "minimum_counts": [10, 20], "new_rule": "largest eligible observed calibration novelty; none means abstain_all", "risk_coverage_grid": "abstain_all plus 0,1/8,...,1"},
+  "prohibited_inference": ["no test-driven readout or baseline changes", "no guaranteed test risk from calibration", "no fresh-validation claim for previously observed deployment split", "no historical-witness application without binding", "no new API collection", "no final rebuttal drafting or submission"]
+}

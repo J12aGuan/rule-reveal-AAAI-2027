@@ -1,0 +1,4 @@
+agent_id,MENU-001,MENU-002
+AGENT-001,subset:item_1|item_3|item_5,subset:item_2|item_4
+AGENT-002,subset:item_1|item_3|item_5,subset:item_2|item_5
+AGENT-003,subset:item_2|item_4,subset:item_2|item_4

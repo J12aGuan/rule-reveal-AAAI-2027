@@ -1,0 +1,63 @@
+{
+  "analysis_implementation_version": "3",
+  "budget_max": 8,
+  "deployment_condition": "shifted_deployment",
+  "distance_type": "action",
+  "domain": "subset",
+  "epsilon": null,
+  "full_config_hash": "8f11d6007bac9374d14de170bfe78e29bce7b9c9907562691d1278b47af1d67e",
+  "generator_version": "3.0.0",
+  "input_hash": "b1ee96b08013",
+  "matrix_provenance_snapshot": {
+    "bundle_id": "5b3a604b961ad003f079195c5515c4f0a585a324c6720a2984e794338ed83ff3",
+    "data_source": "demo_synthetic",
+    "data_source_by_split": {
+      "calibration": "demo_synthetic",
+      "reference": "demo_synthetic",
+      "test": "demo_synthetic"
+    }
+  },
+  "matrix_run_dir": "demo_exports/matrices_staging/seed_2099_cfg_8f11d6007bac",
+  "menu_run_dir": "data/generated/runs/seed_2099_cfg_8f11d6007bac",
+  "methods": [
+    {
+      "name": "rulereveal_direct"
+    },
+    {
+      "name": "unweighted_disagreement"
+    },
+    {
+      "name": "random"
+    }
+  ],
+  "mode": "graded",
+  "num_agents": 18,
+  "num_candidate_menus": 500,
+  "num_deployment_menus": 1000,
+  "priors_source": "reference_agents_csv",
+  "priors_used": {
+    "DEMO-REF-COMPLEMENTARITY-AWARE": 0.0555555555555555,
+    "DEMO-REF-COMPLEMENTARITY-NEAR-DUP": 0.0555555555555555,
+    "DEMO-REF-COST-SENSITIVE": 0.0555555555555555,
+    "DEMO-REF-COST-SENSITIVE-NEAR-DUP": 0.0555555555555555,
+    "DEMO-REF-EARLIEST-DEADLINE": 0.0555555555555555,
+    "DEMO-REF-LATENESS-AVERSE": 0.0555555555555555,
+    "DEMO-REF-REWARD-COST-BLEND": 0.0555555555555555,
+    "DEMO-REF-REWARD-FIRST-SCHEDULING": 0.0555555555555555,
+    "DEMO-REF-REWARD-FOCUSED": 0.0555555555555555,
+    "DEMO-REF-REWARD-NEAR-DUP": 0.0555555555555555,
+    "DEMO-REF-RISK-AVERSE": 0.0555555555555555,
+    "DEMO-REF-RISK-AVERSE-NEAR-DUP": 0.0555555555555555,
+    "DEMO-REF-SETUP-FAMILY-AWARE": 0.0555555555555555,
+    "DEMO-REF-STOCHASTIC-2": 0.0555555555555555,
+    "DEMO-REF-STOCHASTIC-3": 0.0555555555555555,
+    "DEMO-REF-STOCHASTIC-4": 0.0555555555555555,
+    "DEMO-REF-STOCHASTIC-5": 0.0555555555555555,
+    "DEMO-REF-STOCHASTIC-BASELINE": 0.0555555555555555
+  },
+  "reference_priors": null,
+  "requires_split_assignment": false,
+  "run_id": "seed_2099_cfg_8f11d6007bac",
+  "run_status": "frozen",
+  "seed": 0
+}

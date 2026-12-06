@@ -1,0 +1,19 @@
+{
+  "calibration_analysis_id_by_method": {
+    "rulereveal_direct": "cf2dcc5300f849bceef94021c904f1cfe9d296e4a4079030a89a4a3fab77d06a"
+  },
+  "frozen_threshold_id_by_calibration_analysis": {
+    "cf2dcc5300f849bceef94021c904f1cfe9d296e4a4079030a89a4a3fab77d06a": "1667a40ac04f9c2b820b73a170922e3e9525cd9216895cb59517deb6b2f4eed1"
+  },
+  "test_evaluation_id_by_threshold": {
+    "1667a40ac04f9c2b820b73a170922e3e9525cd9216895cb59517deb6b2f4eed1": "8931d046ff0c956c9b4272579fd645e1a4dbb8c0f3c95f7aae8f2c97c8c1d916"
+  },
+  "threshold_history": [
+    {
+      "action": "frozen",
+      "at": "2026-07-21T06:23:35.676149+00:00",
+      "calibration_analysis_id": "cf2dcc5300f849bceef94021c904f1cfe9d296e4a4079030a89a4a3fab77d06a",
+      "frozen_threshold_id": "1667a40ac04f9c2b820b73a170922e3e9525cd9216895cb59517deb6b2f4eed1"
+    }
+  ]
+}

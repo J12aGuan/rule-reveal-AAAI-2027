@@ -1,0 +1,12 @@
+{
+  "agent_prior_checksum": "d792617f91db7a194bec7b04e8d4d66a5f3a87d845fa33a0e8abd1ea82ba7966",
+  "deployment_weight_checksum": "e65259462c8b42ac4402e60c79a99267161888c78f920e25fbdc8aa93db5d7d3",
+  "input_hash": "a5662c73ee47",
+  "matrix_checksums": {
+    "candidate_actions_csv": "36168f9916ff89dc7b0823e01cd604746a0702a9bb3662a2cb27952423788dea",
+    "candidate_regret_csv": "80c2de471b4099c75e380270e70293977b61377c72d23a0e68c1ba06ac78a1f4",
+    "deployment_actions_csv": "85ad9bfa870ec47c88a01a7f4c799a7a3e441d0611027c7f7cb8c92a616690c0",
+    "deployment_regret_csv": "34cfa5f03a1f1a81d27858cb205fec2ae1696b0844be452bd00af372dd98b3fd"
+  },
+  "methods_checksum": "199e26dbe294705b6d87e6adea8b42de616654537fc07d7b88ba7a8c93b0beff"
+}

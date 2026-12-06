@@ -1,0 +1,36 @@
+[
+  {
+    "domain": "subset",
+    "core_calibration_count": 56,
+    "maximum_reproduction_difference": 0.0,
+    "original_menu_ids": [
+      "SUB-CAND-000308",
+      "SUB-CAND-000275",
+      "SUB-CAND-000151",
+      "SUB-CAND-000475",
+      "SUB-CAND-000071",
+      "SUB-CAND-000093",
+      "SUB-CAND-000331",
+      "SUB-CAND-000107"
+    ],
+    "padding_removed": 0,
+    "source": "results/rebuttal_20261027/original_predictions.csv"
+  },
+  {
+    "domain": "scheduling",
+    "core_calibration_count": 56,
+    "maximum_reproduction_difference": 0.0,
+    "original_menu_ids": [
+      "SCH-CAND-000354",
+      "SCH-CAND-000432",
+      "SCH-CAND-000044",
+      "SCH-CAND-000036",
+      "SCH-CAND-000312",
+      "SCH-CAND-000406",
+      "SCH-CAND-000029",
+      "SCH-CAND-000398"
+    ],
+    "padding_removed": 0,
+    "source": "results/rebuttal_20261027/original_predictions.csv"
+  }
+]

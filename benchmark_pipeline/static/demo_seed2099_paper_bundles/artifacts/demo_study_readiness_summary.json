@@ -1,0 +1,86 @@
+{
+  "data_source": "demo_synthetic",
+  "final_paper_eligible": false,
+  "coordinates": [
+    {
+      "coordinate_id": "scheduling|matched_deployment|action|graded",
+      "domain": "scheduling",
+      "deployment_condition": "matched_deployment",
+      "distance_type": "action",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "scheduling|matched_deployment|regret|graded",
+      "domain": "scheduling",
+      "deployment_condition": "matched_deployment",
+      "distance_type": "regret",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "scheduling|shifted_deployment|action|graded",
+      "domain": "scheduling",
+      "deployment_condition": "shifted_deployment",
+      "distance_type": "action",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "scheduling|shifted_deployment|regret|graded",
+      "domain": "scheduling",
+      "deployment_condition": "shifted_deployment",
+      "distance_type": "regret",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "subset|matched_deployment|action|graded",
+      "domain": "subset",
+      "deployment_condition": "matched_deployment",
+      "distance_type": "action",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "subset|matched_deployment|regret|graded",
+      "domain": "subset",
+      "deployment_condition": "matched_deployment",
+      "distance_type": "regret",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "subset|shifted_deployment|action|graded",
+      "domain": "subset",
+      "deployment_condition": "shifted_deployment",
+      "distance_type": "action",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    },
+    {
+      "coordinate_id": "subset|shifted_deployment|regret|graded",
+      "domain": "subset",
+      "deployment_condition": "shifted_deployment",
+      "distance_type": "regret",
+      "status": "complete",
+      "calibration_status": "available",
+      "threshold_status": "newly_frozen",
+      "test_status": "complete"
+    }
+  ]
+}

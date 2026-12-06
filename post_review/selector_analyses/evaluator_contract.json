@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "entry_point": "analysis.evaluator.evaluate_suite",
+  "input_alignment": "DataFrame agent IDs and menu IDs; missing values raise, never imputed",
+  "readouts": [
+    "action_signature",
+    "score_nn_l1",
+    "score_nn_l2",
+    "library_mean"
+  ],
+  "action_distance": "Hamming mismatch count / selected menu count",
+  "score_nn_l1_distance": "Python sum absolute normalized-regret differences; no renormalization",
+  "score_nn_l2_distance": "sqrt Python sum squared normalized-regret differences",
+  "nearest_ties": "exact distance equality; all tied IDs lexicographically sorted",
+  "prediction": "unweighted Python sum tied construction-target np.rowmean regrets / tie count",
+  "library_null": "unweighted library mean of construction-target rowmean regrets",
+  "evaluation": "absolute prediction error against evaluation-target rowmean regret",
+  "target_separation": "construction reference targets used to predict; evaluation targets read only after predictions fixed",
+  "cutoff": "explicit fixed threshold on action novelty; <= accepts; threshold=None means abstain-all",
+  "deployment_behavioral_distance": "evaluation-bank Hamming action distance averaged over readout ties, or unavailable",
+  "production_action_reference": "rulereveal.novelty.compute_predictions",
+  "production_score_reference": "rulereveal.content_freeze.predict_score_nearest_neighbour"
+}

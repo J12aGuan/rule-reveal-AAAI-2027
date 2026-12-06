@@ -1,0 +1,13 @@
+suite,lane,cells,original_equals_modal,configs_whole_signature_reproduced,configs
+case_study_matched_action,historical,152,0.868421052631579,7,19
+case_study_matched_action,invalid,152,0.8618421052631579,6,19
+case_study_matched_action,invalid_fallback_only,152,0.868421052631579,7,19
+shifted_action,historical,152,0.8618421052631579,9,19
+shifted_action,invalid,152,0.8618421052631579,9,19
+shifted_action,invalid_fallback_only,152,0.8618421052631579,9,19
+unweighted_b8,historical,152,0.8552631578947368,8,19
+unweighted_b8,invalid,152,0.8486842105263158,7,19
+unweighted_b8,invalid_fallback_only,152,0.8552631578947368,8,19
+earlier_pass_shifted_regret,historical,77,0.8571428571428571,13,19
+earlier_pass_shifted_regret,invalid,77,0.8441558441558441,12,19
+earlier_pass_shifted_regret,invalid_fallback_only,77,0.8571428571428571,13,19

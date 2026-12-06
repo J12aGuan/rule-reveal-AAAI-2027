@@ -1,0 +1,16 @@
+{
+ "stats": {
+  "done": 633,
+  "fallback": 65,
+  "repaired": 8,
+  "retried": 86,
+  "errors": 0,
+  "prompt_tokens": 191290,
+  "completion_tokens": 92278
+ },
+ "errors": [],
+ "n_errors": 0,
+ "elapsed_seconds": 608.8,
+ "planned": 1064,
+ "ran": 633
+}

@@ -1,0 +1,52 @@
+{
+  "domain": "subset",
+  "distance_type": "action",
+  "budget": 8,
+  "matched_suite_menu_ids": [
+    "SUB-CAND-000067",
+    "SUB-CAND-000008"
+  ],
+  "shifted_suite_menu_ids": [
+    "SUB-CAND-000067",
+    "SUB-CAND-000008"
+  ],
+  "wrong_regime_penalty_ratio_shifted_target": 1.0,
+  "wrong_regime_penalty_ratio_matched_target": 1.0,
+  "selected_menu_overlap_jaccard": 1.0,
+  "matched_suite_standard_stress_composition": {
+    "standard": 2,
+    "stress": 0,
+    "unknown": 0
+  },
+  "shifted_suite_standard_stress_composition": {
+    "standard": 2,
+    "stress": 0,
+    "unknown": 0
+  },
+  "matched_suite_under_matched_weights": {
+    "weighted_pair_coverage": 0.4140771604938275,
+    "normalized_weighted_coverage": 1.0000000000000002,
+    "residual_weighted_ambiguity": -5.551115123125783e-17,
+    "total_positive_weight": 0.4140771604938274
+  },
+  "matched_suite_under_shifted_weights": {
+    "weighted_pair_coverage": 0.4139351851851857,
+    "normalized_weighted_coverage": 1.0000000000000004,
+    "residual_weighted_ambiguity": -2.220446049250313e-16,
+    "total_positive_weight": 0.41393518518518546
+  },
+  "shifted_suite_under_shifted_weights": {
+    "weighted_pair_coverage": 0.4139351851851857,
+    "normalized_weighted_coverage": 1.0000000000000004,
+    "residual_weighted_ambiguity": -2.220446049250313e-16,
+    "total_positive_weight": 0.41393518518518546
+  },
+  "shifted_suite_under_matched_weights": {
+    "weighted_pair_coverage": 0.4140771604938275,
+    "normalized_weighted_coverage": 1.0000000000000002,
+    "residual_weighted_ambiguity": -5.551115123125783e-17,
+    "total_positive_weight": 0.4140771604938274
+  },
+  "data_source": "demo_synthetic",
+  "final_paper_eligible": false
+}

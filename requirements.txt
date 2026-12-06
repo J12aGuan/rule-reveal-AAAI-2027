@@ -1,0 +1,23 @@
+# Direct dependencies for the combined RuleReveal project (benchmark_pipeline
+# + agent_runner), one project-root environment. Exact tested versions are in
+# requirements-lock.txt; install from the lock for reproduction.
+#
+# Tested with CPython 3.14.0. The numerical pins follow the recorded
+# environment of the canonical seed-2099 run (nearest patch releases that
+# publish CPython 3.14 wheels). scikit-learn is required only for
+# learned-agent training in agent_runner; its original training version was
+# not recorded, so the tested current release is pinned in the lock.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn
+matplotlib==3.10.9
+PyYAML==6.0.3
+Jinja2==3.1.6
+fastapi==0.139.2
+python-multipart==0.0.32
+uvicorn==0.51.0
+reportlab==5.0.0
+pytest==9.1.1
+httpx==0.28.1
+pypdf==6.14.2

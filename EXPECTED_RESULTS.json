@@ -1,0 +1,126 @@
+{
+  "schema": "rulereveal-expected-results/1",
+  "purpose": "Machine-readable expectations for verifying a reproduction from this package. Small by design: full generated data is regenerated, never shipped as expected output.",
+  "run": {
+    "run_id": "seed_2099_cfg_8f11d6007bac",
+    "root_seed": 2099,
+    "full_config_hash": "8f11d6007bac9374d14de170bfe78e29bce7b9c9907562691d1278b47af1d67e",
+    "generation_config_checksums": {
+      "configs/scheduling_generation.yaml": "4c785dddf5cdedb072428e0984ef19133e747321711548372688d2b6397038ab",
+      "configs/subset_generation.yaml": "c1ddc0fa4b320cf77a36f3912af4f3eb557de5bb637d2f70f763bcb585eda644"
+    }
+  },
+  "scientific_input_fingerprint": {
+    "schema": "rulereveal-scientific-input-fingerprint/1",
+    "seed_scientific_fingerprint": "3c80f455a623c51a91fb23919ed673efb754732df0910b535cad22c87c2afe62",
+    "split_csv_sha256": "efe828c0b831c72dc51c4cb03db3a698e0b51034e716ac2a43becf1310c38fb9",
+    "tie_structure_scientific_sha256": "e1fb7969ef7f83f25358dfaf90ebc59c2f32d3b075c1c4dd711ab655186dd2d1",
+    "combined": "59f489038b60269cf350c33f5636ac7703028b8098119ef98bb1a8fe5820fee1",
+    "verify_command": "python benchmark_pipeline/scripts/scientific_fingerprint.py --run-id seed_2099_cfg_8f11d6007bac"
+  },
+  "source_snapshots": {
+    "note": "Anonymous checksums of the producing source trees (sorted per-file sha256 of every .py file); deliberately not a repository commit id.",
+    "benchmark_pipeline": "90e28d36fa280e0dd0d43227f55cc4712911d5b0689a01ecd2e882e6c67d2eca",
+    "agent_runner": "2f22bd9c373d0317dd0a29fa755c928c3ca79ec002b2b89050e9cb5a849fc6b4"
+  },
+  "expected_artifacts": {
+    "note": "Payload-identical means every member EXCEPT manifest.json is byte-identical across independent honest rebuilds (each artifact's manifest embeds the upstream Seed package's zip-level sha256 and the anonymous source_snapshot, so whole-zip bytes legitimately vary with harmless Seed-timestamp differences). payload_sha256 = sha256 over the canonical JSON list of sorted (member name, member sha256) pairs, manifest.json excluded. Content-stable artifacts are compared by their scientific fingerprint instead.",
+    "Seed/seed_package.zip": {
+      "reproducibility": "content-stable",
+      "seed_scientific_fingerprint": "3c80f455a623c51a91fb23919ed673efb754732df0910b535cad22c87c2afe62"
+    },
+    "Generated_Input/01_core_matrices.zip": {
+      "reproducibility": "payload-identical",
+      "payload_sha256": "27f2f4c22db16fadfe46971e5a174877b9f6c9a5746de1faf5964dc1b10d781e"
+    },
+    "Generated_Input/01_core_tie_structure.zip": {
+      "reproducibility": "content-stable",
+      "tie_structure_scientific_sha256": "e1fb7969ef7f83f25358dfaf90ebc59c2f32d3b075c1c4dd711ab655186dd2d1"
+    },
+    "Generated_Input/03_deployed_algorithm.zip": {
+      "reproducibility": "payload-identical",
+      "payload_sha256": "5c57396c0b03c8697003cb298557a334e23643d9fe0ae4d4343018ec801555a4"
+    },
+    "Generated_Input/04_llm_derived.zip": {
+      "reproducibility": "payload-identical",
+      "payload_sha256": "a8f0f7f69d9c663afade91546347fe36ea4d2fcdc17f93aa8015b47d1e9911f6"
+    },
+    "Collected_Input/04_llm_collection.zip": {
+      "reproducibility": "preserved-evidence-never-regenerated",
+      "sha256": "a0904d469c1ebbc3626d4ece96757a194cb2d1165270941bf13ff3a5cc5cbda9"
+    },
+    "Collected_Input/04_llm_raw_cache.zip": {
+      "reproducibility": "preserved-evidence-never-regenerated",
+      "sha256": "a79b59b21fd0733ec19b8330ea43f37585c9de6f20f62642e69b069f693c2e9c"
+    },
+    "historical_tie_witness.json.gz": {
+      "reproducibility": "preserved-evidence-never-regenerated",
+      "sha256": "d72ebe85d687cabc089095a67abc7626182649b3de4d351417170883e3ab0eb9"
+    },
+    "Output/01..07": {
+      "reproducibility": "scientifically-deterministic",
+      "note": "Scientific members (tables, matrices, result manifests, figure source data) are deterministic; each build embeds fresh study/execution ids, wall-clock runtimes, and re-rendered figure rasters, so bundle zip bytes differ between builds."
+    }
+  },
+  "tie_structure_expectations": {
+    "scheduling_exact_tie_cells": 90313,
+    "scheduling_float_preferred_near_ties": 250,
+    "subset_exact_tie_cells": 1400,
+    "subset_float_preferred_near_ties": 99,
+    "witness_differing_cells": 26,
+    "every_differing_witness_action_co_optimal": true
+  },
+  "tie_sensitive_values": {
+    "note": "The three tie-sensitive scheduling ratios. The current default is an honest regeneration and does NOT reproduce the paper values; the preserved, fingerprint-bound historical witness does, through the same downstream computation (bundle 07).",
+    "current_default": {
+      "wrong_regime_penalty_scheduling_action_b16": 2.0851063840200177,
+      "residual_ratio_scheduling_random": 113.48500000674234,
+      "baseline_ratio_range_scheduling": [
+        53.67,
+        237.46
+      ]
+    },
+    "historical_witness": {
+      "wrong_regime_penalty_scheduling_action_b16": 2.020408164102546,
+      "residual_ratio_scheduling_random": 112.25058278752137,
+      "baseline_ratio_range_scheduling": [
+        53.18,
+        233.82
+      ]
+    },
+    "paper_values_and_tolerances": {
+      "wrong_regime_penalty_scheduling_action_b16": {
+        "value": 2.02,
+        "tolerance": 0.005
+      },
+      "residual_ratio_scheduling_random": {
+        "value": 112.3,
+        "tolerance": 0.06
+      },
+      "baseline_ratio_range_scheduling": {
+        "low": 53.2,
+        "high": 233.8,
+        "tolerance": 0.05
+      }
+    }
+  },
+  "content_freeze_expectations": {
+    "result_manifest_counts": {
+      "verified_yes": 143,
+      "verified_no": 3,
+      "not_recomputable": 6,
+      "withdrawn": 5
+    },
+    "verified_no_claims_all_tie_sensitive_with_supplementary_status": "historically_supported_tie_validated",
+    "notable_values": {
+      "table1_subset_llm_agents_abstained_mae": 0.3376107214699842,
+      "paper_rounded": 0.338
+    }
+  },
+  "verification_commands": [
+    "python benchmark_pipeline/scripts/scientific_fingerprint.py --run-id seed_2099_cfg_8f11d6007bac",
+    "python - <<'PY'  # payload checksum of a store zip (compare with expected_artifacts payload_sha256)\nimport zipfile, hashlib, json, sys\npath = 'reference_artifacts/Generated_Input/seed_2099_cfg_8f11d6007bac/01_core_matrices.zip'\nwith zipfile.ZipFile(path) as zf:\n    rows = sorted((n, hashlib.sha256(zf.read(n)).hexdigest()) for n in zf.namelist() if not n.endswith('manifest.json'))\nprint(hashlib.sha256(json.dumps(rows, separators=(',', ':')).encode()).hexdigest())\nPY",
+    "cd benchmark_pipeline && python -m pytest -q",
+    "cd benchmark_pipeline && RULEREVEAL_TEST_USE_CONFIGURED_STORE=1 RULEREVEAL_ARTIFACT_ROOT=\"$(pwd)/../reference_artifacts\" python -m pytest tests/test_content_freeze.py tests/test_tie_validation.py tests/test_historical_tie_witness.py tests/test_scientific_fingerprint.py -q"
+  ]
+}

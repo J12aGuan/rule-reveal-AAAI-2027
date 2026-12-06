@@ -1,0 +1,10 @@
+{
+  "finished_at": "2026-07-21T06:23:15.424102+00:00",
+  "per_method_runtime_seconds": {
+    "random": 0.14172495796810836,
+    "rulereveal_direct": 0.0044423750368878245,
+    "unweighted_disagreement": 0.012705583940260112
+  },
+  "runtime_seconds": 2.99117891700007,
+  "started_at": "2026-07-21T06:23:12.432910+00:00"
+}

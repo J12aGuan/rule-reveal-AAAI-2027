@@ -1,0 +1,4 @@
+method,num_selected,runtime_seconds,final_weighted_pair_coverage,requested_budget_max,final_step,stopping_reason,final_normalized_weighted_coverage
+rulereveal_direct,2,0.004690458066761494,0.12828941523148113,8,2,zero_marginal_gain,0.9999999999999998
+unweighted_disagreement,2,0.015023875050246716,0.12828941523148113,8,2,zero_marginal_gain,0.9999999999999998
+random,8,0.06885387504007667,0.12808218365935153,8,8,budget_reached,0.9983846557273978

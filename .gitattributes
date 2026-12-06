@@ -1,0 +1,5 @@
+# No end-of-line conversion on any platform. Files in this repository are
+# verified by checksum and by byte comparison, so a checkout must be
+# byte-identical to what was committed (Git on Windows would otherwise
+# rewrite line endings in the working tree).
+* -text

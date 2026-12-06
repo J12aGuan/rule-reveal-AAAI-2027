@@ -1,0 +1,63 @@
+{
+  "bundle_id": "5b3a604b961ad003f079195c5515c4f0a585a324c6720a2984e794338ed83ff3",
+  "calibration_agent_ids": [
+    "DEMO-CAL-REWARD-TWIN",
+    "DEMO-CAL-RISK-AVERSE-NOISY",
+    "DEMO-CAL-BLENDED-NOVEL",
+    "DEMO-CAL-ADVERSARIAL",
+    "DEMO-CAL-RISK-AVERSE-TWIN",
+    "DEMO-CAL-COST-SENSITIVE-TWIN",
+    "DEMO-CAL-COMPLEMENTARITY-TWIN",
+    "DEMO-CAL-EARLIEST-DEADLINE-TWIN",
+    "DEMO-CAL-COST-SENSITIVE-NOISY",
+    "DEMO-CAL-COMPLEMENTARITY-NOISY",
+    "DEMO-CAL-REWARD-BLEND-DEADLINE",
+    "DEMO-CAL-PARTIAL-ADVERSARIAL",
+    "DEMO-CAL-REWARD-NOISY"
+  ],
+  "data_source": "demo_synthetic",
+  "data_source_by_split": {
+    "calibration": "demo_synthetic",
+    "reference": "demo_synthetic",
+    "test": "demo_synthetic"
+  },
+  "demo_agent_count": 18,
+  "demo_agent_ids": [
+    "DEMO-REF-REWARD-FOCUSED",
+    "DEMO-REF-RISK-AVERSE",
+    "DEMO-REF-COST-SENSITIVE",
+    "DEMO-REF-COMPLEMENTARITY-AWARE",
+    "DEMO-REF-EARLIEST-DEADLINE",
+    "DEMO-REF-REWARD-FIRST-SCHEDULING",
+    "DEMO-REF-LATENESS-AVERSE",
+    "DEMO-REF-SETUP-FAMILY-AWARE",
+    "DEMO-REF-STOCHASTIC-BASELINE",
+    "DEMO-REF-REWARD-NEAR-DUP",
+    "DEMO-REF-RISK-AVERSE-NEAR-DUP",
+    "DEMO-REF-COST-SENSITIVE-NEAR-DUP",
+    "DEMO-REF-COMPLEMENTARITY-NEAR-DUP",
+    "DEMO-REF-REWARD-COST-BLEND",
+    "DEMO-REF-STOCHASTIC-2",
+    "DEMO-REF-STOCHASTIC-3",
+    "DEMO-REF-STOCHASTIC-4",
+    "DEMO-REF-STOCHASTIC-5"
+  ],
+  "demo_stochastic_seed": 0,
+  "full_config_hash": "8f11d6007bac9374d14de170bfe78e29bce7b9c9907562691d1278b47af1d67e",
+  "generated_at": "2026-07-21T06:23:12.326344+00:00",
+  "matrix_schema_version": 1,
+  "menu_generator_version": "3.0.0",
+  "num_calibration_agents": 13,
+  "num_test_agents": 8,
+  "run_id": "seed_2099_cfg_8f11d6007bac",
+  "test_agent_ids": [
+    "DEMO-TEST-REWARD-TWIN",
+    "DEMO-TEST-COST-SENSITIVE-NOISY",
+    "DEMO-TEST-BLENDED-NOVEL",
+    "DEMO-TEST-ADVERSARIAL",
+    "DEMO-TEST-RISK-AVERSE-TWIN",
+    "DEMO-TEST-COMPLEMENTARITY-TWIN",
+    "DEMO-TEST-EARLIEST-DEADLINE-TWIN",
+    "DEMO-TEST-COMPLEMENTARITY-NOISY"
+  ]
+}

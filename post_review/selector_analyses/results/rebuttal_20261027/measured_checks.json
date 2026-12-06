@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "check_id": "original.subset.matched.b8.action_mae",
+      "actual": 0.0025076931785714303,
+      "evidence_path": "results/rebuttal_20261027/original_predictions.csv",
+      "row_key": "domain=subset,split=test,represented_family=True,readout=action_signature"
+    },
+    {
+      "check_id": "original.subset.matched.b8.score_mae",
+      "actual": 0.0026643992916666683,
+      "evidence_path": "results/rebuttal_20261027/original_predictions.csv",
+      "row_key": "domain=subset,split=test,represented_family=True,readout=score_nn_l1"
+    },
+    {
+      "check_id": "original.scheduling.matched.b8.action_mae",
+      "actual": 0.0011687700415151526,
+      "evidence_path": "results/rebuttal_20261027/original_predictions.csv",
+      "row_key": "domain=scheduling,split=test,represented_family=True,readout=action_signature"
+    },
+    {
+      "check_id": "original.scheduling.matched.b8.score_mae",
+      "actual": 0.001143101809523811,
+      "evidence_path": "results/rebuttal_20261027/original_predictions.csv",
+      "row_key": "domain=scheduling,split=test,represented_family=True,readout=score_nn_l1"
+    },
+    {
+      "check_id": "original.subset.matched.b8.cutoff",
+      "actual": 0.375,
+      "evidence_path": "results/rebuttal_20261027/cutoff_rule_audit.csv",
+      "row_key": "domain=subset,tolerance=0.05,minimum_accepted_count=10"
+    },
+    {
+      "check_id": "original.scheduling.matched.b8.cutoff",
+      "actual": 0.25,
+      "evidence_path": "results/rebuttal_20261027/cutoff_rule_audit.csv",
+      "row_key": "domain=scheduling,tolerance=0.05,minimum_accepted_count=10"
+    }
+  ]
+}

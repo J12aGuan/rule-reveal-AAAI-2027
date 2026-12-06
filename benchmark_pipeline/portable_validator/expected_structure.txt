@@ -1,0 +1,89 @@
+Expected structure of what you return: matrices/<run_id>/
+============================================================
+
+<run_id> is the exact run ID supplied with the delivery (e.g. seed_2027_cfg_c5a55ba90d86)
+-- it must be the directory name itself, character for character.
+
+matrices/
+`-- <run_id>/
+    |-- reference_agents.csv
+    |-- manifest.json
+    |-- subset/
+    |   |-- candidate/
+    |   |   |-- actions.csv
+    |   |   `-- regret.csv
+    |   |-- matched_deployment/
+    |   |   |-- actions.csv
+    |   |   `-- regret.csv
+    |   `-- shifted_deployment/
+    |       |-- actions.csv
+    |       `-- regret.csv
+    `-- scheduling/
+        |-- candidate/
+        |   |-- actions.csv
+        |   `-- regret.csv
+        |-- matched_deployment/
+        |   |-- actions.csv
+        |   `-- regret.csv
+        `-- shifted_deployment/
+            |-- actions.csv
+            `-- regret.csv
+
+Exactly 14 required files total:
+  1 reference_agents.csv
+  1 manifest.json  (REQUIRED as of this revision -- matrix provenance is mandatory, see below)
+  6 actions.csv   (subset x 3 banks + scheduling x 3 banks)
+  6 regret.csv    (subset x 3 banks + scheduling x 3 banks)
+
+manifest.json is a small JSON file recording which menu run this export was
+produced against, so it can never be silently reused if the menu run is
+later regenerated with a different configuration under the same run_id.
+Required keys:
+  run_id             -- must equal <run_id> (the directory name) exactly
+  full_config_hash   -- copy this verbatim from that run's own manifest.json
+                        (data/generated/runs/<run_id>/manifest.json)
+  matrix_schema_version -- an integer identifying the shape of this export
+                        format; use 1 unless told otherwise
+  generated_at       -- an ISO-8601 timestamp of when you produced this export
+Optional key:
+  agent_registry_checksum -- if you also include agent_registry.csv, the
+                        SHA-256 hex digest of that file's exact bytes, so a
+                        stale/edited registry delivered alongside a newer
+                        actions.csv/regret.csv set is also caught
+
+Example manifest.json:
+{
+  "run_id": "seed_2027_cfg_c5a55ba90d86",
+  "full_config_hash": "c5a55ba90d862f817dd8688fe8b9f7a8e442eeded7e02338b2ab7f651c1b21bc",
+  "matrix_schema_version": 1,
+  "generated_at": "2026-03-01T14:32:00+00:00"
+}
+
+validate_handoff.py checks all of this for you before you send anything
+back -- run it and fix anything it reports before delivering.
+
+No other files are required or expected in this tree (no menu_ids.csv,
+no .npy files -- see J2_DATA_CONTRACT.md and README.md for why).
+
+Optional (calibration/test agents -- a later delivery on top of the
+required reference-agent files above):
+  agent_registry.csv  -- one row per (agent_id, domain), split in
+                        {"reference", "calibration", "test"}
+  evaluation_actions.csv       -- one per domain, under candidate/ only:
+                        calibration/test agents' chosen actions on the
+                        candidate bank's menus
+  evaluation_deployment_regret.csv -- one per domain per deployment bank
+                        (matched_deployment, shifted_deployment):
+                        calibration/test agents' own normalized regret
+
+You do NOT need to compute predicted regret, prediction error, novelty, or
+an abstention threshold for calibration/test agents -- rulereveal computes
+all of that itself from these raw files. You also do NOT need to send
+heldout_predictions.csv for a new delivery; that file is legacy-only.
+
+"subset" / "scheduling" = the two decision domains.
+"candidate" / "matched_deployment" / "shifted_deployment" = the three menu
+banks per domain (six banks total). You evaluate every one of the six
+domain/bank combinations -- do not skip a bank because it "looks similar"
+to another; matched_deployment and shifted_deployment always use their
+own independently generated menus, never candidate's.

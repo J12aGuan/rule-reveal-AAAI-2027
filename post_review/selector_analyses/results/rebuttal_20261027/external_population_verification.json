@@ -1,0 +1,1175 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "external_population_counts",
+      "passed": true
+    },
+    {
+      "check": "complete_expected_prediction_grid",
+      "passed": true,
+      "actual": 48412,
+      "expected": 48412
+    },
+    {
+      "check": "unique_observation_keys",
+      "passed": true
+    },
+    {
+      "check": "external_only_population_label",
+      "passed": true
+    },
+    {
+      "check": "behavioral_distance_available_from_actions",
+      "passed": true
+    },
+    {
+      "check": "absolute_errors_recompute",
+      "passed": true
+    },
+    {
+      "check": "scheduling_matched_deployment_all_agents_common_to_all_suites",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_spt_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_spt_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_edd_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_edd_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_wspt_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_wspt_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_family_batch_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_family_batch_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc0.5_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc0.5_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc1_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc1_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc2_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc2_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc4_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc4_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc8_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_atc8_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search5_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search5_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search15_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search15_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search50_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search50_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search200_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search200_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search800_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_matched_deployment_ALG-SCHEDULING-alg_search800_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "scheduling_shifted_deployment_all_agents_common_to_all_suites",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_spt_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_spt_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_edd_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_edd_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_wspt_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_wspt_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_family_batch_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_family_batch_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc0.5_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc0.5_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc1_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc1_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc2_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc2_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc4_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc4_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc8_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_atc8_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search5_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search5_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search15_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search15_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search50_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search50_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search200_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search200_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search800_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_scheduling_shifted_deployment_ALG-SCHEDULING-alg_search800_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "subset_matched_deployment_all_agents_common_to_all_suites",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_greedy_reward_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_greedy_reward_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_greedy_ratio_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_greedy_ratio_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen0_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen0_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio0_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio0_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen9_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen9_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio9_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio9_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen18_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen18_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio18_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio18_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen36_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen36_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio36_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio36_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen72_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_pen72_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio72_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_penratio72_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_exact_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_exact_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_coarse_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_coarse_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_risk_blind_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_risk_blind_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_risk_half_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_risk_half_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_risk_double_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_dp_risk_double_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search1_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search1_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search2_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search2_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search3_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search3_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search6_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_search6_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_satis0_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_satis0_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_satis5_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_satis5_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_satis10_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_matched_deployment_ALG-SUBSET-alg_satis10_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "subset_shifted_deployment_all_agents_common_to_all_suites",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_greedy_reward_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_greedy_reward_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_greedy_ratio_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_greedy_ratio_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen0_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen0_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio0_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio0_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen9_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen9_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio9_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio9_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen18_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen18_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio18_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio18_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen36_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen36_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio36_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio36_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen72_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_pen72_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio72_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_penratio72_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_exact_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_exact_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_coarse_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_coarse_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_risk_blind_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_risk_blind_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_risk_half_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_risk_half_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_risk_double_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_dp_risk_double_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search1_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search1_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search2_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search2_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search3_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search3_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search6_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_search6_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_satis0_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_satis0_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_satis5_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_satis5_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_satis10_action_signature",
+      "passed": true
+    },
+    {
+      "check": "production_ties_subset_shifted_deployment_ALG-SUBSET-alg_satis10_score_nn_l1",
+      "passed": true
+    },
+    {
+      "check": "every_actual_recomputes_from_external_target_menus",
+      "passed": true,
+      "max_difference": 0.0
+    },
+    {
+      "check": "every_prediction_recomputes_from_saved_ties",
+      "passed": true,
+      "max_difference": 0.0
+    },
+    {
+      "check": "every_behavioral_distance_recomputes_from_observed_actions",
+      "passed": true,
+      "max_difference": 0.0
+    },
+    {
+      "check": "rulereveal_b8_readouts_match_production",
+      "passed": true,
+      "max_difference": 0.0
+    },
+    {
+      "check": "summary_maes_recompute",
+      "passed": true,
+      "max_difference": 0.0
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "scheduling_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_scheduling_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_scheduling_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_scheduling_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_scheduling_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_submitted_default_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_paper_largest_observed_0.025_10",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_submitted_default_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_paper_largest_observed_0.05_10",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_submitted_default_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_paper_largest_observed_0.1_10",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_submitted_default_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_paper_largest_observed_0.025_20",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_submitted_default_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_paper_largest_observed_0.05_20",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_submitted_default_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "subset_calibration_no_external_ids",
+      "passed": true
+    },
+    {
+      "check": "core_only_cutoff_subset_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_ids_subset_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_count_subset_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "accepted_error_subset_paper_largest_observed_0.1_20",
+      "passed": true
+    },
+    {
+      "check": "original_external_accepted_counts_reproduced",
+      "passed": true,
+      "actual": {
+        "scheduling": 1,
+        "subset": 15
+      }
+    }
+  ],
+  "prediction_rows": 48412,
+  "external_population_counts": {
+    "subset": 24,
+    "scheduling": 14
+  },
+  "independent_coauthor_signoff": "pending",
+  "new_evidence_class": "A_internal_pending_policy"
+}

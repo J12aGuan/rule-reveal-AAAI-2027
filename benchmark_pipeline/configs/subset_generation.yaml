@@ -1,0 +1,91 @@
+# Configuration for the resource-constrained subset-selection menu banks.
+#
+# Six banks are generated per run for this domain's counterpart in
+# scheduling_generation.yaml: 250 standard + 250 stress candidate menus
+# (candidate_condition field distinguishes them within one 500-menu
+# candidate bank), and 1,000 paired matched/shifted deployment menus (each
+# pair shares a base_menu_id and differs only in item risk -- see
+# deployment_template below and docs/MENU_BANK_DESIGN.md).
+#
+# All ranges are [minimum, maximum] and inclusive on both ends unless noted.
+# These values are initial experimental design choices for pilot
+# generation, not tuned or theoretically optimal coefficients (except the
+# oracle-tie thresholds, tuned once via simulation -- see
+# docs/MENU_BANK_DESIGN.md's menu-quality validation section).
+
+generator_version: "3.0.0"
+
+candidate_standard_menus: 250
+candidate_stress_menus: 250
+deployment_templates: 1000
+
+# Oracle-tie rejection filter (rulereveal.oracle.reject_for_oracle_ties):
+# reject and regenerate a menu if oracle_tie_count > oracle_tie_count_threshold
+# AND oracle_tie_count / feasible_action_count > oracle_tie_fraction_threshold.
+oracle_tie_count_threshold: 5
+oracle_tie_fraction_threshold: 0.20
+
+# Reject and regenerate a menu with fewer than this many feasible subset
+# actions (including the empty action).
+min_feasible_actions: 10
+
+# Bound on regeneration attempts for one bank_menu_index before generation
+# aborts with an error (never loops unboundedly).
+max_generation_attempts_per_menu: 50
+
+candidate_standard:
+  items_per_menu: [5, 8]
+  reward_range: [5, 20]
+  cost_range: [1, 8]
+  risk_range: [0.05, 0.40]
+  capacity_range: [8, 15]
+  max_selected: 3
+  number_of_categories: [2, 4]
+  complementarity_pairs_per_menu: [1, 3]
+  complementarity_bonus_range: [2, 6]
+  risk_coefficient: 36.0
+  category_overlap_penalty: 2.0
+  shift_variable: "none"
+
+candidate_stress:
+  items_per_menu: [5, 8]
+  reward_range: [5, 20]
+  cost_range: [1, 8]
+  risk_range: [0.20, 0.60]
+  capacity_range: [8, 15]
+  max_selected: 3
+  number_of_categories: [2, 4]
+  complementarity_pairs_per_menu: [1, 3]
+  complementarity_bonus_range: [2, 6]
+  risk_coefficient: 36.0
+  category_overlap_penalty: 2.0
+  shift_variable: "risk"
+
+# One shared template distribution produces both the matched and shifted
+# version of each of the 1,000 deployment menus: every field is drawn once
+# and shared verbatim by both versions, except risk, which is drawn once as
+# a percentile (see pairing_transformation below) and independently mapped
+# into matched_risk_range for the matched version and shifted_risk_range
+# for the shifted version.
+deployment_template:
+  items_per_menu: [5, 8]
+  reward_range: [5, 20]
+  cost_range: [1, 8]
+  matched_risk_range: [0.05, 0.40]
+  shifted_risk_range: [0.20, 0.60]
+  capacity_range: [8, 15]
+  max_selected: 3
+  number_of_categories: [2, 4]
+  complementarity_pairs_per_menu: [1, 3]
+  complementarity_bonus_range: [2, 6]
+  risk_coefficient: 36.0
+  category_overlap_penalty: 2.0
+
+# The reproducible transformation used to derive a template's matched and
+# shifted risk values from one shared per-item percentile draw (see
+# rulereveal.generators.common.percentile_preserving_remap). Recorded here
+# (and hashed into run identity) rather than left as an unlabeled
+# implementation detail.
+pairing_transformation:
+  name: "percentile_preserving_linear_remap"
+  version: "1.0"

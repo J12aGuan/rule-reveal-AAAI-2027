@@ -1,0 +1,29 @@
+{
+  "accepted_agent_mae": 0.04618829212500001,
+  "analysis_implementation_version": "3",
+  "auroc_auprc": {
+    "available": false,
+    "reason": "AUROC/AUPRC require a scientifically-confirmed binary correctness label not yet defined for this benchmark"
+  },
+  "calibration_analysis_id": "f26b81194abc65f47a662a6620e6a358938510135ecdb1e7c947dca47d48c4ca",
+  "created_at": "2026-07-21T06:23:46.712636+00:00",
+  "family_separation_summary": {
+    "mean_novelty_difference": 0.625,
+    "outside_family_count": 4,
+    "outside_family_mean_novelty": 0.625,
+    "represented_family_count": 4,
+    "represented_family_mean_novelty": 0.0
+  },
+  "fraction_abstained": 0.0,
+  "fraction_accepted": 1.0,
+  "frozen_threshold": 1.0,
+  "frozen_threshold_id": "85f6ef802ae13bd6387fdf2d1b81b9985466f9ba0eb2d024cb59f6b5fbadb517",
+  "num_abstained": 0,
+  "num_accepted": 8,
+  "num_test_agents": 8,
+  "overall_prediction_mae": 0.04618829212500001,
+  "result_id": "seed_2099_cfg_8f11d6007bac/scheduling/matched_deployment/regret/graded/inputs_a5662c73ee47",
+  "test_evaluation_id": "7ae2e5c6e7a24d65a53132b08f16ef6e7e575b50ab8203b0499976932150a189",
+  "test_matrix_checksum": "8f6261b38b4e8c785a9784651d8567420e4ef4bb06bc66a24becc56a7f8ee4ab",
+  "test_registry_checksum": "cd79da6ef72d5a807b9ff68a54ba51ec4585393a3911b07dcbe84fc6b59dbd10"
+}

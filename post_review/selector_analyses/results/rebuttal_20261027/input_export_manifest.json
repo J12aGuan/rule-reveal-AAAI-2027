@@ -1,0 +1,99 @@
+{
+  "subset": {
+    "schema": 1,
+    "run_id": "seed_2099_cfg_8f11d6007bac",
+    "domain": "subset",
+    "seed_run_dir": "supplementary/benchmark_pipeline/data/generated/runs/seed_2099_cfg_8f11d6007bac",
+    "core_source": "supplementary/reference_artifacts/Generated_Input/seed_2099_cfg_8f11d6007bac/01_core_matrices.zip",
+    "core_manifest_sha256": "2b33b2e46fcb03b75d04c07cc6733da919f87b7e47135c378c1e491405c7ec3e",
+    "seed_manifest_sha256": "33bdc1ca23a89eadad893f8cde66d7f700db4a1f195b2dc89cd9e002eeced9a9",
+    "source_checksums_verified": true,
+    "candidate_scoring": {
+      "input_key": "0392308c33a507d64bb946bf336ee282e2d297d89e8de829d1074544035c1cb4",
+      "inputs": {
+        "schema": 1,
+        "domain": "subset",
+        "actions": "d0ff923adefdadcacc983fc4609cb24b6f6f615046914a5dfd342a8d87217328",
+        "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+        "bank_files": {
+          "complementarities.csv": "287a0b749ea057b1f062540fa45af70609b3ef4ba75bf8e267b386972b9a36b4",
+          "items.csv": "49d855b70f097de5829f7701d8b6cff8017d2c4e882ef80d4f2e9384fbf4c117",
+          "menu_embeddings.csv": "de60f3aca9bfd2dd4fdc994c414920770f48b9c3a5cb4ba5809fff4beba0a5a8",
+          "menu_summary.csv": "20c4875b7b87e61b49d099076e17ae5821e3d3c5b1662bf31b7459a1a90fc074",
+          "menus.csv": "8c8428a2b2374f99c2cac4a6cdf52ebcbddc417d91d9ad57a0d98574aa9bb4c4"
+        }
+      },
+      "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+      "unique_menu_action_pairs": 3047,
+      "observed_response_cells": 119000,
+      "invalid_observed_pairs": [],
+      "csv_sha256": "0603be653c84fc11c77e877e313e754eea97a545e7bc2d6bfb1565a489b2a74a",
+      "cache_status": "created",
+      "cache_path": "cache/export/candidate_scores_subset_0392308c33a507d64bb9.csv"
+    },
+    "reference_score_crosscheck": {
+      "status": "verified_with_tolerance",
+      "max_absolute_difference": 0.0,
+      "exactly_equal_cells": 61000,
+      "total_cells": 61000,
+      "absolute_tolerance": 1e-10
+    },
+    "reference_count": 122,
+    "calibration_count": 56,
+    "test_count": 60,
+    "candidate_count": 500,
+    "deployment_counts": {
+      "matched_deployment": 1000,
+      "shifted_deployment": 1000
+    },
+    "deployment_behavioral_distance": "unavailable: official core removes heldout deployment action scratch files"
+  },
+  "scheduling": {
+    "schema": 1,
+    "run_id": "seed_2099_cfg_8f11d6007bac",
+    "domain": "scheduling",
+    "seed_run_dir": "supplementary/benchmark_pipeline/data/generated/runs/seed_2099_cfg_8f11d6007bac",
+    "core_source": "supplementary/reference_artifacts/Generated_Input/seed_2099_cfg_8f11d6007bac/01_core_matrices.zip",
+    "core_manifest_sha256": "2b33b2e46fcb03b75d04c07cc6733da919f87b7e47135c378c1e491405c7ec3e",
+    "seed_manifest_sha256": "33bdc1ca23a89eadad893f8cde66d7f700db4a1f195b2dc89cd9e002eeced9a9",
+    "source_checksums_verified": true,
+    "candidate_scoring": {
+      "input_key": "7f06e11109998b6a897fadca687fcc553c90469fe8da25f2b33f83a471436e03",
+      "inputs": {
+        "schema": 1,
+        "domain": "scheduling",
+        "actions": "22dda7c337410d484d83ae5c8f80aef1f728ae8c85393faefb41509353da07e3",
+        "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+        "bank_files": {
+          "jobs.csv": "170958d961b7a0c596a1dac08656bddc1e08d198cb3a0bb92299684654e268bb",
+          "menu_embeddings.csv": "952ab0077912ea5d26ce44b9061f43fedc15a74521968fc591c813a0d4872dbe",
+          "menu_summary.csv": "fb7486b05aa92779c50894a6d195cf633c5efe845db7e117452dad4cdff6f880",
+          "menus.csv": "f9e248ce117931ea2817984fa3c096698d6e2f7c34fd42cac219ee801c2921bf"
+        }
+      },
+      "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+      "unique_menu_action_pairs": 6180,
+      "observed_response_cells": 119500,
+      "invalid_observed_pairs": [],
+      "csv_sha256": "0f7cd7465a8fa16326fbc124ebda860cf6e7ab9ddf4c0f715ef27ef22e9c227d",
+      "cache_status": "created",
+      "cache_path": "cache/export/candidate_scores_scheduling_7f06e11109998b6a897f.csv"
+    },
+    "reference_score_crosscheck": {
+      "status": "verified_with_tolerance",
+      "max_absolute_difference": 0.0,
+      "exactly_equal_cells": 61000,
+      "total_cells": 61000,
+      "absolute_tolerance": 1e-10
+    },
+    "reference_count": 122,
+    "calibration_count": 56,
+    "test_count": 61,
+    "candidate_count": 500,
+    "deployment_counts": {
+      "matched_deployment": 1000,
+      "shifted_deployment": 1000
+    },
+    "deployment_behavioral_distance": "unavailable: official core removes heldout deployment action scratch files"
+  }
+}

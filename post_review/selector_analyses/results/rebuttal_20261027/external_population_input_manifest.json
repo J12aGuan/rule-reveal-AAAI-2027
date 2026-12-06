@@ -1,0 +1,211 @@
+{
+  "subset": {
+    "run_id": "seed_2099_cfg_8f11d6007bac",
+    "domain": "subset",
+    "population": "external_algorithms",
+    "archive_path": "supplementary/reference_artifacts/Generated_Input/seed_2099_cfg_8f11d6007bac/03_deployed_algorithm.zip",
+    "archive_sha256": "19b931ed1ab25821f2594117a5afb49086a2ac5064d14bcd250f4d05f8c39a4c",
+    "source_member_checksums_verified": true,
+    "count_report": {
+      "ingested_count": 24,
+      "paper_reported_count": 24,
+      "matches_paper_reported_count": true
+    },
+    "candidate_response_count": 12000,
+    "common_agent_ids_all_banks": [
+      "ALG-SUBSET-alg_greedy_reward",
+      "ALG-SUBSET-alg_greedy_ratio",
+      "ALG-SUBSET-alg_pen0",
+      "ALG-SUBSET-alg_penratio0",
+      "ALG-SUBSET-alg_pen9",
+      "ALG-SUBSET-alg_penratio9",
+      "ALG-SUBSET-alg_pen18",
+      "ALG-SUBSET-alg_penratio18",
+      "ALG-SUBSET-alg_pen36",
+      "ALG-SUBSET-alg_penratio36",
+      "ALG-SUBSET-alg_pen72",
+      "ALG-SUBSET-alg_penratio72",
+      "ALG-SUBSET-alg_dp_exact",
+      "ALG-SUBSET-alg_dp_coarse",
+      "ALG-SUBSET-alg_dp_risk_blind",
+      "ALG-SUBSET-alg_dp_risk_half",
+      "ALG-SUBSET-alg_dp_risk_double",
+      "ALG-SUBSET-alg_search1",
+      "ALG-SUBSET-alg_search2",
+      "ALG-SUBSET-alg_search3",
+      "ALG-SUBSET-alg_search6",
+      "ALG-SUBSET-alg_satis0",
+      "ALG-SUBSET-alg_satis5",
+      "ALG-SUBSET-alg_satis10"
+    ],
+    "exclusions": [],
+    "score_exports": {
+      "candidate": {
+        "input_key": "d22de358a587538dce659de5ab2e81fb55daa5e6831a28da2f66ddaaf7a39e9e",
+        "inputs": {
+          "schema": 1,
+          "domain": "subset",
+          "actions": "e0a5934cc802157d8406ec5fa8fcb014fd756f5fec84aac417b7f2ee49a617a9",
+          "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+          "bank_files": {
+            "complementarities.csv": "287a0b749ea057b1f062540fa45af70609b3ef4ba75bf8e267b386972b9a36b4",
+            "items.csv": "49d855b70f097de5829f7701d8b6cff8017d2c4e882ef80d4f2e9384fbf4c117",
+            "menu_embeddings.csv": "de60f3aca9bfd2dd4fdc994c414920770f48b9c3a5cb4ba5809fff4beba0a5a8",
+            "menu_summary.csv": "20c4875b7b87e61b49d099076e17ae5821e3d3c5b1662bf31b7459a1a90fc074",
+            "menus.csv": "8c8428a2b2374f99c2cac4a6cdf52ebcbddc417d91d9ad57a0d98574aa9bb4c4"
+          }
+        },
+        "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+        "unique_menu_action_pairs": 3007,
+        "observed_response_cells": 12000,
+        "invalid_observed_pairs": [],
+        "csv_sha256": "7bc91c4fc2bdda399ab2e623ebf333a8a970408bb1175f19787f3fcde036ec63",
+        "cache_status": "created",
+        "cache_path": "cache/external/candidate_scores_subset_d22de358a587538dce65.csv"
+      },
+      "matched_deployment": {
+        "input_key": "2b70f7451ee5cbdc20451390542aa67d21cfa4c36996237e2ff0d59065b5f6f6",
+        "inputs": {
+          "schema": 1,
+          "domain": "subset",
+          "actions": "062f1258c85ab866884ee63a7a249f5db6f7162b79583534d5e21d4cabc1196e",
+          "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+          "bank_files": {
+            "complementarities.csv": "25abe76eab0b8923c2c78224e9c59d1dd5bed1bc00ca06919db584a4b2081d48",
+            "items.csv": "283a49ed096b11e816e9e781b7bce026baaefc6a97d7c4dcd0f726ec0bd0dcf4",
+            "menu_summary.csv": "ed2247e7a5fe1b7b8a8d94cc02e3d6cf739e99138d800ee97cf96447a24c5eb6",
+            "menus.csv": "76c7abf266e3a19d8e61df6427a4849455b3300a9f00fc59445ce8b91e7f08a4"
+          }
+        },
+        "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+        "unique_menu_action_pairs": 6324,
+        "observed_response_cells": 24000,
+        "invalid_observed_pairs": [],
+        "csv_sha256": "1ab4651b563955a298f30fe6f29340f0dae822a6ffc8dfaa7c0cf87a15c7c8f0",
+        "cache_status": "created",
+        "cache_path": "cache/external/candidate_scores_subset_2b70f7451ee5cbdc2045.csv"
+      },
+      "shifted_deployment": {
+        "input_key": "6ccac6bdc75c0e878d2680ddaee993102000a1fe47fce4b77df0fb1a42cf6d86",
+        "inputs": {
+          "schema": 1,
+          "domain": "subset",
+          "actions": "cfdf87da2e0f175f2f94b3dd54c4d2e63c449f20a18c91749bc071cce20dcdab",
+          "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+          "bank_files": {
+            "complementarities.csv": "d08ae33c29d7ca15cb5d28771b977f8a3a35bfe0c3c70a57e8f289dbb18f3308",
+            "items.csv": "94c1163dcf80b3a1c44b263981f46dc6ea967dbd4b238c21e93d23e62c92eea8",
+            "menu_summary.csv": "1aeb3297a9066cf4f3b948cffab5b241cda74a488a7d30a367489cc217ed7f5b",
+            "menus.csv": "46a7b2677326c33b9ff82fa0f3a288722c2591671fbbca8e59b11898ab129fe4"
+          }
+        },
+        "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+        "unique_menu_action_pairs": 5686,
+        "observed_response_cells": 24000,
+        "invalid_observed_pairs": [],
+        "csv_sha256": "949796f17d61b3ecd1884a51e222792190bc140fdc308538f42b291cface818b",
+        "cache_status": "created",
+        "cache_path": "cache/external/candidate_scores_subset_6ccac6bdc75c0e878d26.csv"
+      }
+    },
+    "behavioral_distance": "available_from_observed_external_and_reference_deployment_actions"
+  },
+  "scheduling": {
+    "run_id": "seed_2099_cfg_8f11d6007bac",
+    "domain": "scheduling",
+    "population": "external_algorithms",
+    "archive_path": "supplementary/reference_artifacts/Generated_Input/seed_2099_cfg_8f11d6007bac/03_deployed_algorithm.zip",
+    "archive_sha256": "19b931ed1ab25821f2594117a5afb49086a2ac5064d14bcd250f4d05f8c39a4c",
+    "source_member_checksums_verified": true,
+    "count_report": {
+      "ingested_count": 14,
+      "paper_reported_count": 14,
+      "matches_paper_reported_count": true
+    },
+    "candidate_response_count": 7000,
+    "common_agent_ids_all_banks": [
+      "ALG-SCHEDULING-alg_spt",
+      "ALG-SCHEDULING-alg_edd",
+      "ALG-SCHEDULING-alg_wspt",
+      "ALG-SCHEDULING-alg_family_batch",
+      "ALG-SCHEDULING-alg_atc0.5",
+      "ALG-SCHEDULING-alg_atc1",
+      "ALG-SCHEDULING-alg_atc2",
+      "ALG-SCHEDULING-alg_atc4",
+      "ALG-SCHEDULING-alg_atc8",
+      "ALG-SCHEDULING-alg_search5",
+      "ALG-SCHEDULING-alg_search15",
+      "ALG-SCHEDULING-alg_search50",
+      "ALG-SCHEDULING-alg_search200",
+      "ALG-SCHEDULING-alg_search800"
+    ],
+    "exclusions": [],
+    "score_exports": {
+      "candidate": {
+        "input_key": "6efd2d5b734402f529ae60914896961fd3a6562d21e588d291385a861994d209",
+        "inputs": {
+          "schema": 1,
+          "domain": "scheduling",
+          "actions": "e0d34eb232cc61778ad48a48415c3264104fad179c625f279a2e73230640044b",
+          "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+          "bank_files": {
+            "jobs.csv": "170958d961b7a0c596a1dac08656bddc1e08d198cb3a0bb92299684654e268bb",
+            "menu_embeddings.csv": "952ab0077912ea5d26ce44b9061f43fedc15a74521968fc591c813a0d4872dbe",
+            "menu_summary.csv": "fb7486b05aa92779c50894a6d195cf633c5efe845db7e117452dad4cdff6f880",
+            "menus.csv": "f9e248ce117931ea2817984fa3c096698d6e2f7c34fd42cac219ee801c2921bf"
+          }
+        },
+        "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+        "unique_menu_action_pairs": 4656,
+        "observed_response_cells": 7000,
+        "invalid_observed_pairs": [],
+        "csv_sha256": "19c5d163ade046201b85392ce2519af8dec86e2ac7511a9bb198b3ce69374f4b",
+        "cache_status": "created",
+        "cache_path": "cache/external/candidate_scores_scheduling_6efd2d5b734402f529ae.csv"
+      },
+      "matched_deployment": {
+        "input_key": "1f3d590fbb27cf743b3e4ae4ccb799b84443b3e95763815cb833f75ec9107c57",
+        "inputs": {
+          "schema": 1,
+          "domain": "scheduling",
+          "actions": "31d54fcaf3219b4cb095ddd8691f5723fb9680489066d67842da774e2a940a19",
+          "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+          "bank_files": {
+            "jobs.csv": "176eabeb56ae63e2d7f32cf2072f945c9fe8eec717fb2d9fd9ef268bd41545eb",
+            "menu_summary.csv": "2bad9daa2f89e81f785fc248f456ea032b66c4219d2eb23f5addfc82d79bb52e",
+            "menus.csv": "126c94941ccf48924b17fe8a7b8c069a047f017729401170d543dfc7bfb997f5"
+          }
+        },
+        "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+        "unique_menu_action_pairs": 9086,
+        "observed_response_cells": 14000,
+        "invalid_observed_pairs": [],
+        "csv_sha256": "e1d0ca275b79b92693c9ab4ffc340a913f6f74b7d83575dd3052984c479f1ae7",
+        "cache_status": "created",
+        "cache_path": "cache/external/candidate_scores_scheduling_1f3d590fbb27cf743b3e.csv"
+      },
+      "shifted_deployment": {
+        "input_key": "276d401fc11504d0123e264f5193650bbed04b505c5d93d7627a8113ab2b411b",
+        "inputs": {
+          "schema": 1,
+          "domain": "scheduling",
+          "actions": "ec5911d878b646f63b62b5d159416f7ec0ec0dddc96243de4911256056909ccb",
+          "scorer_source": "2760a55b3a79685718eb316c87bfc2fe62e699aaf962e933f1333000dce8269d",
+          "bank_files": {
+            "jobs.csv": "6ee8bba30b18fb13af85aecce031b5d4c8dd47ff1f1d53201df2ac0ed6be34d9",
+            "menu_summary.csv": "6ceb9f54c0e34b2fac93f0b5535e88af089a7e4a0230ca1a16c5ab81cc96f558",
+            "menus.csv": "bb4d5ddb160f351c87b37b50a4ce3e018821d7ec4af9a7e13ac632587dd1372b"
+          }
+        },
+        "scorer": "rulereveal.deployed_algorithm_analysis.score_actions_on_bank",
+        "unique_menu_action_pairs": 9377,
+        "observed_response_cells": 14000,
+        "invalid_observed_pairs": [],
+        "csv_sha256": "bd2aeae276e8862225ec8668973627d3633107a8cc3fe8b4240419de9ae0cb07",
+        "cache_status": "created",
+        "cache_path": "cache/external/candidate_scores_scheduling_276d401fc11504d0123e.csv"
+      }
+    },
+    "behavioral_distance": "available_from_observed_external_and_reference_deployment_actions"
+  }
+}

@@ -1,0 +1,21 @@
+source,suite,n,accepted,median_novelty,accepted_mae,rejected_mae,accepted_mae_fallback_as_invalid,rejected_mae_fallback_as_invalid,accepted_ids
+original_rep0,case_study_matched_action,19,3,6.0,0.01939458493333317,0.3376107214699842,0.01939458493333317,0.37491077371998427,LLM-grok-4.20-0309-reasoning-cost_min|LLM-grok-4.20-0309-reasoning-reward_max|LLM-grok-4.20-0309-reasoning-terse
+original_rep0,shifted_action,19,2,6.0,0.008244574666666726,0.2556732780565206,0.008244574666666726,0.3176166778212265,LLM-grok-4.20-0309-reasoning-cost_min|LLM-grok-4.20-0309-reasoning-reward_max
+original_rep0,unweighted_b8,19,1,6.0,0.0039039339999995537,0.30631223209613523,0.0039039339999995537,0.33946783409613523,LLM-grok-4.20-0309-reasoning-cost_min
+original_rep0,earlier_pass_shifted_regret,19,3,6.0,0.029372846666666674,0.18088936756114415,0.029372846666666674,0.24670422981114415,LLM-grok-4.20-0309-reasoning-cost_min|LLM-grok-4.20-0309-reasoning-reward_max|LLM-grok-4.20-0309-reasoning-terse
+fresh_modal,case_study_matched_action,19,3,6.0,0.01939458493333317,0.3361510294828216,0.01939458493333317,0.3734510817328216,LLM-grok-4.20-0309-reasoning-cost_min|LLM-grok-4.20-0309-reasoning-reward_max|LLM-grok-4.20-0309-reasoning-terse
+fresh_modal,shifted_action,19,2,6.0,0.008244574666666726,0.2417545144436602,0.008244574666666726,0.30369791420836606,LLM-grok-4.20-0309-reasoning-cost_min|LLM-grok-4.20-0309-reasoning-reward_max
+fresh_modal,unweighted_b8,19,1,6.0,0.0039039339999995537,0.3030080203635344,0.0039039339999995537,0.3361636223635345,LLM-grok-4.20-0309-reasoning-cost_min
+fresh_modal,earlier_pass_shifted_regret,4,0,5.5,,0.08159529472077921,,0.08159529472077921,
+completion_single,case_study_matched_action,11,0,7.0,,0.4842003941732269,,0.7009258079914088,
+completion_single,shifted_action,11,0,7.0,,0.26534809901212114,,0.638689504830303,
+completion_single,unweighted_b8,11,0,7.0,,0.49763541989153526,,0.7164553508006262,
+completion_single,earlier_pass_shifted_regret,11,0,7.0,,0.2964674186275176,,0.6698088244456993,
+relaxed_modal,case_study_matched_action,5,3,3.0,0.029326037119047604,0.10057939175961539,0.029326037119047604,0.10057939175961539,LLM-claude-opus-4-5-20251101-deliberative|LLM-claude-sonnet-4-5-20250929-deliberative|LLM-gpt-4.1-2025-04-14-deliberative
+relaxed_modal,shifted_action,5,1,3.0,0.14125282349999996,0.14055999980357137,0.14125282349999996,0.14055999980357137,LLM-gpt-4.1-2025-04-14-deliberative
+relaxed_modal,unweighted_b8,5,1,4.0,0.04787732149999997,0.09049856900833333,0.04787732149999997,0.09049856900833333,LLM-claude-opus-4-5-20251101-deliberative
+fresh_each_repeat,case_study_matched_action,133,21,6.0,0.019394584933333174,0.33627837595198706,,,LLM-grok-4.20-0309-reasoning-cost_min:1.00|LLM-grok-4.20-0309-reasoning-reward_max:1.00|LLM-grok-4.20-0309-reasoning-terse:1.00
+fresh_each_repeat,shifted_action,133,15,6.0,0.008704606555555612,0.23634261483231425,,,LLM-grok-4.20-0309-reasoning-cost_min:1.00|LLM-grok-4.20-0309-reasoning-reward_max:0.86|LLM-grok-4.20-0309-reasoning-terse:0.29
+fresh_each_repeat,unweighted_b8,133,7,6.0,0.0039039339999995537,0.3058028527996437,,,LLM-grok-4.20-0309-reasoning-cost_min:1.00
+fresh_each_repeat,earlier_pass_shifted_regret,28,0,6.0,,0.0815952947207792,,,
+combined_30 (19 finals original + 11 completed),case_study_matched_action,30,3,6.0,0.01939458493333317,0.39733243997871276,0.01939458493333317,0.5077317136083423,LLM-grok-4.20-0309-reasoning-cost_min|LLM-grok-4.20-0309-reasoning-reward_max|LLM-grok-4.20-0309-reasoning-terse

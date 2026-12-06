@@ -1,0 +1,11 @@
+{
+  "schema": "rulereveal-bank-control-verification/1",
+  "updated_utc": "2026-10-29T02:22:07.833653+00:00",
+  "checks": 11426,
+  "passed": 11426,
+  "failed": 0,
+  "prediction_rows": 148104,
+  "suite_count": 1224,
+  "failures": [],
+  "coauthor_signoff": "pending"
+}

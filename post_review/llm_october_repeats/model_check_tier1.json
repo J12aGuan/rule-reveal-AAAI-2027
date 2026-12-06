@@ -1,0 +1,45 @@
+{
+ "anthropic": {
+  "wanted": [
+   "claude-haiku-4-5-20251001",
+   "claude-opus-4-5-20251101",
+   "claude-sonnet-4-5-20250929"
+  ],
+  "present": [
+   "claude-haiku-4-5-20251001",
+   "claude-opus-4-5-20251101",
+   "claude-sonnet-4-5-20250929"
+  ],
+  "missing": [],
+  "n_listed": 14,
+  "listing_error": ""
+ },
+ "grok": {
+  "wanted": [
+   "grok-4.20-0309-non-reasoning",
+   "grok-4.20-0309-reasoning"
+  ],
+  "present": [
+   "grok-4.20-0309-non-reasoning",
+   "grok-4.20-0309-reasoning"
+  ],
+  "missing": [],
+  "n_listed": 14,
+  "listing_error": ""
+ },
+ "openai": {
+  "wanted": [
+   "gpt-4.1-2025-04-14",
+   "gpt-4o-2024-08-06",
+   "gpt-4o-mini-2024-07-18"
+  ],
+  "present": [
+   "gpt-4.1-2025-04-14",
+   "gpt-4o-2024-08-06",
+   "gpt-4o-mini-2024-07-18"
+  ],
+  "missing": [],
+  "n_listed": 134,
+  "listing_error": ""
+ }
+}

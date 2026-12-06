@@ -1,0 +1,9 @@
+backend,model,calls,prompt_tokens,completion_tokens,approx_usd
+anthropic,claude-haiku-4-5-20251001,6908,2203601,2867687,16.54
+anthropic,claude-opus-4-5-20251101,7768,2464722,3150637,91.09
+anthropic,claude-sonnet-4-5-20250929,6952,2169010,2567000,45.01
+grok,grok-4.20-0309-non-reasoning,476,203490,4197,0.67
+grok,grok-4.20-0309-reasoning,357,152082,5945,0.55
+openai,gpt-4.1-2025-04-14,973,254195,631061,5.56
+openai,gpt-4o-2024-08-06,119,30583,7294,0.15
+openai,gpt-4o-mini-2024-07-18,1331,345876,747970,0.5

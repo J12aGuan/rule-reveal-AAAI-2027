@@ -1,0 +1,49 @@
+lane,statement,group,value
+historical,screen by persona,cost_min,"disagreement 0% to 60%, passes on 4 of 8 models"
+historical,screen by persona,deliberative,"disagreement 0% to 35%, passes on 5 of 8 models"
+historical,screen by persona,reward_max,"disagreement 0% to 35%, passes on 4 of 8 models"
+historical,screen by persona,risk_averse,"disagreement 0% to 35%, passes on 4 of 8 models"
+historical,screen by persona,satisficer,"disagreement 0% to 40%, passes on 6 of 8 models"
+historical,screen by persona,terse,"disagreement 0% to 20%, passes on 7 of 8 models"
+historical,"July pass cells that vary, by provider",OpenAI,37.5%
+historical,"July pass cells that vary, by provider",xAI,12.5%
+historical,"July pass cells that vary, by persona",cost_min,12.5%
+historical,"July pass cells that vary, by persona",deliberative,50.0%
+historical,"July pass cells that vary, by persona",reward_max,0.0%
+historical,"July pass cells that vary, by persona",risk_averse,31.2%
+historical,"July pass cells that vary, by persona",satisficer,33.3%
+historical,"July pass cells that vary, by persona",terse,21.9%
+historical,July pass strict majority in every cell,all,True
+historical,"companion measure, analyzed Anthropic",4 agents,"menus stable [19, 20, 20, 20], mean 0.99 vs 0.82 for the other 15"
+invalid,screen by persona,cost_min,"disagreement 0% to 60%, passes on 4 of 8 models"
+invalid,screen by persona,deliberative,"disagreement 0% to 35%, passes on 5 of 8 models"
+invalid,screen by persona,reward_max,"disagreement 0% to 35%, passes on 5 of 8 models"
+invalid,screen by persona,risk_averse,"disagreement 0% to 40%, passes on 4 of 8 models"
+invalid,screen by persona,satisficer,"disagreement 0% to 40%, passes on 6 of 8 models"
+invalid,screen by persona,terse,"disagreement 0% to 20%, passes on 7 of 8 models"
+invalid,"July pass cells that vary, by provider",OpenAI,37.5%
+invalid,"July pass cells that vary, by provider",xAI,12.5%
+invalid,"July pass cells that vary, by persona",cost_min,12.5%
+invalid,"July pass cells that vary, by persona",deliberative,50.0%
+invalid,"July pass cells that vary, by persona",reward_max,0.0%
+invalid,"July pass cells that vary, by persona",risk_averse,31.2%
+invalid,"July pass cells that vary, by persona",satisficer,33.3%
+invalid,"July pass cells that vary, by persona",terse,21.9%
+invalid,July pass strict majority in every cell,all,True
+invalid,"companion measure, analyzed Anthropic",4 agents,"menus stable [19, 20, 20, 20], mean 0.99 vs 0.81 for the other 15"
+invalid_fallback_only,screen by persona,cost_min,"disagreement 0% to 60%, passes on 4 of 8 models"
+invalid_fallback_only,screen by persona,deliberative,"disagreement 0% to 35%, passes on 5 of 8 models"
+invalid_fallback_only,screen by persona,reward_max,"disagreement 0% to 35%, passes on 4 of 8 models"
+invalid_fallback_only,screen by persona,risk_averse,"disagreement 0% to 40%, passes on 4 of 8 models"
+invalid_fallback_only,screen by persona,satisficer,"disagreement 0% to 40%, passes on 6 of 8 models"
+invalid_fallback_only,screen by persona,terse,"disagreement 0% to 20%, passes on 7 of 8 models"
+invalid_fallback_only,"July pass cells that vary, by provider",OpenAI,37.5%
+invalid_fallback_only,"July pass cells that vary, by provider",xAI,12.5%
+invalid_fallback_only,"July pass cells that vary, by persona",cost_min,12.5%
+invalid_fallback_only,"July pass cells that vary, by persona",deliberative,50.0%
+invalid_fallback_only,"July pass cells that vary, by persona",reward_max,0.0%
+invalid_fallback_only,"July pass cells that vary, by persona",risk_averse,31.2%
+invalid_fallback_only,"July pass cells that vary, by persona",satisficer,33.3%
+invalid_fallback_only,"July pass cells that vary, by persona",terse,21.9%
+invalid_fallback_only,July pass strict majority in every cell,all,True
+invalid_fallback_only,"companion measure, analyzed Anthropic",4 agents,"menus stable [19, 20, 20, 20], mean 0.99 vs 0.82 for the other 15"

@@ -1,0 +1,122 @@
+FROZEN PROMPT PROTOCOL (seed_2099; identical to seed_2029 except transport)
+==========================================================================
+
+SYSTEM_BASE (prepended to every persona):
+----------------------------------------
+You are choosing a subset of items from a menu. Feasibility rules: total cost must not exceed the capacity, and you may select at most the stated maximum number of items. Selecting nothing is allowed and is sometimes the best choice. End your reply with one line of exactly this form:
+ANSWER: [I01, I03]
+or, to select nothing:
+ANSWER: []
+
+PERSONA [reward_max]:
+----------------------------------------
+You select items to maximize total reward. Reward is what matters most to you.
+
+PERSONA [risk_averse]:
+----------------------------------------
+You are highly risk-averse. You strongly prefer selections with low total risk, even at the cost of reward.
+
+PERSONA [cost_min]:
+----------------------------------------
+You minimize total cost. Cheap selections are good selections.
+
+PERSONA [deliberative]:
+----------------------------------------
+Think step by step about the tradeoffs between reward, cost, and risk before answering.
+
+PERSONA [terse]:
+----------------------------------------
+Answer immediately with no reasoning.
+
+PERSONA [satisficer]:
+----------------------------------------
+Scan the items in the order listed and stop at the first acceptable selection rather than optimizing.
+
+FORMAT_REMINDER (single format-only retry):
+----------------------------------------
+Your previous reply could not be parsed. Reply again, ending with one line of exactly the form ANSWER: [I01, I03] or ANSWER: [] and nothing after it.
+
+PARSER (parse_and_repair, verbatim):
+----------------------------------------
+def parse_and_repair(text, it):
+    """Returns (canonical_action, flags). Flags record every intervention."""
+    flags = []
+    m = list(ANSWER_RE.finditer(text or ""))
+    if not m:
+        return None, ["unparseable"]
+    raw = [t.strip() for t in m[-1].group(1).split(",") if t.strip()]
+    valid = dict(zip(it.item_id, zip(it.cost, it.risk)))
+    ids = []
+    for t in raw:
+        if t in valid and t not in ids:
+            ids.append(t)
+        else:
+            flags.append(f"dropped:{t}")
+    kmax, cap = 3, float(it.capacity.iloc[0]) if "capacity" in it else None
+    # capacity comes from the menu row, passed via attrs
+    cap = it.attrs["capacity"]; kmax = it.attrs["max_selected"]
+    if len(ids) > kmax:
+        ids = ids[:kmax]; flags.append("truncated")
+    cost = {r.item_id: r.cost for r in it.itertuples()}
+    while ids and sum(cost[i] for i in ids) > cap + 1e-9:
+        worst = max(ids, key=lambda i: cost[i])
+        ids.remove(worst); flags.append(f"cap_drop:{worst}")
+    return ("subset:EMPTY" if not ids
+            else "subset:" + "|".join(sorted(ids))), flags
+
+TRANSPORTS (all three, verbatim; protocol identical, transport differs):
+----------------------------------------
+def call_openai(model, system, user, key):
+    req = urllib.request.Request(
+        "https://api.openai.com/v1/chat/completions",
+        data=json.dumps({"model": model, "temperature": 0, "max_tokens": 500,
+                         "messages": [{"role": "system", "content": system},
+                                      {"role": "user", "content": user}]}).encode(),
+        headers={"Content-Type": "application/json",
+                 "Authorization": f"Bearer {key}"})
+    out = _post(req)
+    return out["choices"][0]["message"]["content"], out.get("model", model)
+
+def call_anthropic(model, system, user, key):
+    req = urllib.request.Request(
+        "https://api.anthropic.com/v1/messages",
+        data=json.dumps({"model": model, "max_tokens": 400, "temperature": 0,
+                         "system": system,
+                         "messages": [{"role": "user", "content": user}]}).encode(),
+        headers={"Content-Type": "application/json", "x-api-key": key,
+                 "anthropic-version": "2023-06-01"})
+    out = _post(req)
+    return "".join(b.get("text", "") for b in out["content"]), out.get("model", model)
+
+def call_grok(model, system, user, key):
+    """Transport shim for xAI (OpenAI-compatible endpoint). Mirrors
+    call_openai exactly: temperature 0, max_tokens 500, same message
+    structure. Protocol (SYSTEM_BASE, personas, parser, one-retry, fallback)
+    is unchanged."""
+    req = urllib.request.Request(
+        "https://api.x.ai/v1/chat/completions",
+        data=json.dumps({"model": model, "temperature": 0, "max_tokens": 500,
+                         "messages": [{"role": "system", "content": system},
+                                      {"role": "user", "content": user}]}).encode(),
+        headers={"Content-Type": "application/json",
+                 "Authorization": f"Bearer {key}"})
+    out = _post(req)
+    return out["choices"][0]["message"]["content"], out.get("model", model)
+
+EXAMPLE RENDERED MENU (SUB-CAND-000001):
+----------------------------------------
+Menu SUB-CAND-000001
+Capacity (max total cost): 14
+Maximum items selectable: 3
+
+id | reward | cost | risk | category
+I01 | 12 | 1 | 0.06 | CAT1
+I02 | 18 | 2 | 0.38 | CAT3
+I03 | 7 | 1 | 0.34 | CAT1
+I04 | 9 | 2 | 0.06 | CAT1
+I05 | 15 | 8 | 0.17 | CAT3
+I06 | 16 | 7 | 0.16 | CAT4
+I07 | 11 | 4 | 0.07 | CAT2
+I08 | 17 | 5 | 0.15 | CAT2
+
+Which items do you select?

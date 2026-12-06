@@ -1,0 +1,7 @@
+domain,evidence_class,tolerance,is_primary,status,threshold,accepted_count,abstained_count,accepted_percentage,abstained_percentage,accepted_calibration_mae,minimum_accepted_count,total_calibration_count,protocol
+scheduling,A,0.025000000000000001,False,threshold_found,0.25,56,0,100,0,0.001110999796343539,10,56,submitted_unchanged;unreported_numeric_rows_are_new_analysis
+scheduling,A,0.050000000000000003,True,threshold_found,0.25,56,0,100,0,0.001110999796343539,10,56,submitted_unchanged;unreported_numeric_rows_are_new_analysis
+scheduling,A,0.10000000000000001,False,threshold_found,0.25,56,0,100,0,0.001110999796343539,10,56,submitted_unchanged;unreported_numeric_rows_are_new_analysis
+subset,A,0.025000000000000001,False,threshold_found,0.375,56,0,100,0,0.0069815735986394579,10,56,submitted_unchanged;unreported_numeric_rows_are_new_analysis
+subset,A,0.050000000000000003,True,threshold_found,0.375,56,0,100,0,0.0069815735986394579,10,56,submitted_unchanged;unreported_numeric_rows_are_new_analysis
+subset,A,0.10000000000000001,False,threshold_found,0.375,56,0,100,0,0.0069815735986394579,10,56,submitted_unchanged;unreported_numeric_rows_are_new_analysis

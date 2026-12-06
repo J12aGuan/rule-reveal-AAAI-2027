@@ -1,0 +1,16 @@
+{
+  "display_aliases": {
+    "kcenter_menu_diversity": "kcenter",
+    "facility_location_coreset": "facility_location"
+  },
+  "changed_rows": {
+    "predictions_long": 0,
+    "cross_selector_summary": 0,
+    "paired_differences": 0,
+    "paired_differences_long": 0,
+    "suites": 0,
+    "suite_diagnostics": 0
+  },
+  "operation": "display_method_ids_only",
+  "scientific_values_changed": false
+}

@@ -1,0 +1,13 @@
+method,step,menu_index,menu_id,selection_kind
+rulereveal_direct,1,43,SCH-CAND-000044,actual
+rulereveal_direct,2,7,SCH-CAND-000008,actual
+unweighted_disagreement,1,79,SCH-CAND-000080,actual
+unweighted_disagreement,2,0,SCH-CAND-000001,actual
+random,1,325,SCH-CAND-000326,representative_repetition
+random,2,150,SCH-CAND-000151,representative_repetition
+random,3,347,SCH-CAND-000348,representative_repetition
+random,4,126,SCH-CAND-000127,representative_repetition
+random,5,310,SCH-CAND-000311,representative_repetition
+random,6,291,SCH-CAND-000292,representative_repetition
+random,7,427,SCH-CAND-000428,representative_repetition
+random,8,333,SCH-CAND-000334,representative_repetition

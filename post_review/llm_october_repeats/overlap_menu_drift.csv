@@ -1,0 +1,16 @@
+agent_id,early_modal,early_share,fresh_modal,fresh_share,same_modal,early_modal_is_fallback,same_modal_valid_answers_only,original_rep0
+LLM-gpt-4.1-2025-04-14-deliberative,subset:I02,0.7142857142857143,subset:I02,1.0,True,True,False,subset:I02
+LLM-gpt-4.1-2025-04-14-terse,subset:I01|I02,1.0,subset:I01|I02,1.0,True,False,True,subset:I01|I02
+LLM-gpt-4o-2024-08-06-satisficer,subset:I01|I02,1.0,subset:I01|I02,1.0,True,False,True,subset:I01|I02
+LLM-gpt-4o-mini-2024-07-18-cost_min,subset:I02|I03,1.0,subset:I02|I03,1.0,True,False,True,subset:I01|I02
+LLM-gpt-4o-mini-2024-07-18-deliberative,subset:I02,1.0,subset:I02,1.0,True,True,False,subset:I02
+LLM-gpt-4o-mini-2024-07-18-risk_averse,subset:I02|I04,0.7142857142857143,subset:I02|I04,1.0,True,False,True,subset:I02|I04
+LLM-gpt-4o-mini-2024-07-18-satisficer,subset:I01|I02,1.0,subset:I01|I02,1.0,True,False,True,subset:I01|I02
+LLM-gpt-4o-mini-2024-07-18-terse,subset:I02|I03,1.0,subset:I02|I03,1.0,True,False,True,subset:I02|I03
+LLM-grok-4.20-0309-non-reasoning-cost_min,subset:I02,1.0,subset:I02,1.0,True,False,True,subset:I02
+LLM-grok-4.20-0309-non-reasoning-risk_averse,subset:I04,1.0,subset:I04,1.0,True,False,True,subset:I04
+LLM-grok-4.20-0309-non-reasoning-satisficer,subset:I01,1.0,subset:I01,1.0,True,False,True,subset:I01
+LLM-grok-4.20-0309-non-reasoning-terse,subset:I01|I03,0.7142857142857143,subset:I01|I02,0.8571428571428571,False,False,False,subset:I01|I03
+LLM-grok-4.20-0309-reasoning-cost_min,subset:EMPTY,1.0,subset:EMPTY,1.0,True,False,True,subset:EMPTY
+LLM-grok-4.20-0309-reasoning-reward_max,subset:I01|I02,1.0,subset:I01|I02,1.0,True,False,True,subset:I01|I02
+LLM-grok-4.20-0309-reasoning-terse,subset:I01|I02,1.0,subset:I01|I02,1.0,True,False,True,subset:I01|I02

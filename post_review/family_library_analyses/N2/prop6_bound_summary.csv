@@ -1,0 +1,5 @@
+domain,regime,eps_regret_radius,agents,within_bound,exact_signature_agents,exact_signature_within_bound,kappa_median,misses
+subset,matched,0.03162920600000001,56,56,34,34,0.0006602525,
+subset,shifted,0.014045763000000001,56,55,40,40,0.0012018444999999998,HELD-IN_-047 (novelty 1)
+scheduling,matched,0.0041788699999999995,55,55,41,41,0.000127059,
+scheduling,shifted,0.004231107999999999,55,55,41,41,0.00021633,

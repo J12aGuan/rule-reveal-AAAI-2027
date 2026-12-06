@@ -1,0 +1,32 @@
+{
+  "analysis_implementation_version": "3",
+  "budget": 8,
+  "calibration_analysis_id": "6376f3eb07e96aaf6cb275624d70fcfd9cb12e2cda30075ce5daf2f9fae04aeb",
+  "calibration_matrix_checksum": "b8be5815713cf2d17902deebdeb72fb8e5c3dbeec6a559cd10776580d45385ca",
+  "calibration_registry_checksum": "592160ddbd42221c21429acfff22c5a702b0e0333f11287c5a9aae078a84003b",
+  "created_at": "2026-07-21T06:23:28.951385+00:00",
+  "deployment_condition": "matched_deployment",
+  "distance_mode": "graded",
+  "distance_type": "regret",
+  "domain": "subset",
+  "matrix_bundle_checksum": "9e75c26476b558a1dcb9dc9af636112f20928298bf77b32362c36f8b57240258",
+  "maximum_calibration_mae": 0.05,
+  "menu_run_id": "seed_2099_cfg_8f11d6007bac",
+  "method": "rulereveal_direct",
+  "num_calibration_agents": 13,
+  "reference_registry_checksum": "7053fa0173192ebcdab7a6cc9c92a4e8c5f6fe1ac87c63fd9ecefcca20a4af99",
+  "result_id": "seed_2099_cfg_8f11d6007bac/subset/matched_deployment/regret/graded/inputs_e242bfcda5ae",
+  "selected_menu_checksum": "4c29e57d82be176c07d165c4882137c0b2d0667f9fed127552b1cb41f90ce9c3",
+  "suggested_threshold": {
+    "calibration_accepted_mae": 0.008059232424242418,
+    "calibration_coverage": 0.8461538461538461,
+    "maximum_calibration_mae": 0.05,
+    "minimum_accepted_count": 10,
+    "num_abstained": 2,
+    "num_accepted": 11,
+    "selection_rule": "largest_coverage_subject_to_calibration_mae",
+    "status": "threshold_found",
+    "threshold": 0.5
+  },
+  "threshold_selection_rule": "largest_coverage_subject_to_calibration_mae"
+}

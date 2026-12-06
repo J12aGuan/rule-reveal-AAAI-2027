@@ -1,0 +1,4 @@
+threshold,split,accepted_count,abstained_count,coverage,accepted_percentage,abstained_percentage,prediction_risk,meets_minimum_accepted_count,eligible_tolerance_0025,eligible_tolerance_005,eligible_tolerance_010
+0.0,calibration,9,4,0.6923076923076923,69.23076923076923,30.76923076923077,0.0001680862222222184,False,False,False,False
+0.5,calibration,11,2,0.8461538461538461,84.61538461538461,15.384615384615385,0.008059232424242418,True,True,True,True
+1.0,calibration,13,0,1.0,100.0,0.0,0.07865148742735042,True,False,False,True

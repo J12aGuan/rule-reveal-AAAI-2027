@@ -1,0 +1,28 @@
+{
+  "artifact_class": "demo_input",
+  "bundle_id": "350f5423a8ed1d9e6590c50ff0e0318040874cbd3f05660dbd23bec6466e2fff",
+  "data_source": "demo_synthetic",
+  "dataset_id": "350f5423a8ed1d9e6590c50ff0e0318040874cbd3f05660dbd23bec6466e2fff",
+  "demo_input_file_checksums": {
+    "api_call_metadata.csv": "75411f0eabc8b476020997d2977f501384d0f1c9b956fa9d18060e5f750a3aad",
+    "llm_responses.csv": "e148380f1a79b53f34188f949880925780c2ea3c771fa52192d66df4d406fed1",
+    "matrices/llm/subset/candidate/actions.csv": "ac6ea060517cf1eb2aa187ea7b911dca783dbd04c53d11d58702e44099bf3268",
+    "matrices/llm/subset/matched_deployment/actions.csv": "1cea70fc15eb1f4c14c5993f5585bf8508b45bed8366341e6290b7a5e673f732",
+    "matrices/llm/subset/shifted_deployment/actions.csv": "19ad23564eea42c0b5bdb82390f8a816e0785bf10918f23a7e50ed71cb4d17a6",
+    "model_prompt_registry.csv": "c26c19e1d53b91683731ef7dadf271dbe70bd589150bf252e4af8f253d84284b",
+    "provenance_calls.csv": "7809187dec9096ceb6ceee95b38e4f8c422d1429acc8eae331de26077bf3f976",
+    "provenance_calls_extra.csv": "0cdfef06eb1578b430ce48a0156ad7404f63c3cdc70d27c45971e87819e5503f"
+  },
+  "demo_warning": "DEMO_ONLY -- SYNTHETIC demo_synthetic data. NOT paper-eligible and NOT an official seed-2099 scientific result. For rehearsing the ingestion/analysis pipeline only; never use these numbers as paper evidence.",
+  "deterministic": true,
+  "full_config_hash": "8f11d6007bac9374d14de170bfe78e29bce7b9c9907562691d1278b47af1d67e",
+  "input_zip_sha256": "09015e557ba63d03fc9fc089177b45607bf875a61e3a289cb4131e904fbca273",
+  "maintained_static_demo_input": true,
+  "not_paper_eligible": true,
+  "note": "DEMO_ONLY_llm_case_study -- fictional model IDs, no live API calls; not paper-eligible; not an official seed_2099_cfg_8f11d6007bac result",
+  "official_result": false,
+  "paper_eligible": false,
+  "population_type": "llm",
+  "run_id": "seed_2099_cfg_8f11d6007bac",
+  "schema_version": 1
+}

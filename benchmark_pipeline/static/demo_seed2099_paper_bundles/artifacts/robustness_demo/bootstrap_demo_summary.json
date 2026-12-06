@@ -1,0 +1,19 @@
+{
+  "data_source": "demo_synthetic",
+  "final_paper_eligible": false,
+  "num_repetitions": 20,
+  "paper_run": false,
+  "base_seed": 0,
+  "max_pairwise_distance_error": 0.03300000000000003,
+  "mean_achieved_population_objective": 1.0000000000000002,
+  "objective_stability": 0.0,
+  "mean_jaccard_overlap_with_full_sample": 0.85,
+  "menu_selection_frequency": {
+    "SUB-CAND-000008": 17,
+    "SUB-CAND-000067": 17,
+    "SUB-CAND-000155": 3,
+    "SUB-CAND-000003": 3
+  },
+  "total_runtime_seconds": 0.16037925309501588,
+  "note": "SMOKE-TEST repetition count (20) -- NOT the paper-level replicate count, which remains unresolved/configurable."
+}

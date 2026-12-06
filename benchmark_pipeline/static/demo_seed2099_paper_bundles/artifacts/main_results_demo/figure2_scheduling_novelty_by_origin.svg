@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="sans-serif" font-size="12">
+<rect x="0" y="0" width="640" height="420" fill="white"/>
+<text x="320.0" y="20" text-anchor="middle" font-size="14" font-weight="bold">Novelty by origin (scheduling)</text>
+<line x1="56" y1="56" x2="56" y2="364" stroke="black"/>
+<line x1="56" y1="364" x2="584" y2="364" stroke="black"/>
+<text x="320.0" y="408" text-anchor="middle">Origin (ordinal)</text>
+<text x="14" y="210.0" text-anchor="middle" transform="rotate(-90 14 210.0)">Median novelty</text>
+<polyline points="56.0,364.0" fill="none" stroke="#2f6fed" stroke-width="2"/>
+<circle cx="56.0" cy="364.0" r="3" fill="#2f6fed"/>
+<rect x="572" y="48" width="10" height="10" fill="#2f6fed"/>
+<text x="586" y="56" font-size="10">in_library_family</text>
+<polyline points="584.0,56.0" fill="none" stroke="#e0654b" stroke-width="2"/>
+<circle cx="584.0" cy="56.0" r="3" fill="#e0654b"/>
+<rect x="572" y="62" width="10" height="10" fill="#e0654b"/>
+<text x="586" y="70" font-size="10">outside_family</text>
+</svg>

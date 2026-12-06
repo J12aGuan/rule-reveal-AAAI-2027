@@ -1,0 +1,17 @@
+{
+ "anthropic": {
+  "wanted": [
+   "claude-haiku-4-5-20251001",
+   "claude-opus-4-5-20251101",
+   "claude-sonnet-4-5-20250929"
+  ],
+  "present": [
+   "claude-haiku-4-5-20251001",
+   "claude-opus-4-5-20251101",
+   "claude-sonnet-4-5-20250929"
+  ],
+  "missing": [],
+  "n_listed": 14,
+  "listing_error": ""
+ }
+}

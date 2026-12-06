@@ -1,0 +1,4 @@
+lane,screen_passing,screen_flips_vs_historical,agents,mean_stability,perfect_agents,perfect_ids,cells,consensus_equals_original
+historical,30,none,19,0.8552631578947368,5,claude-haiku-4-5-20251001-satisficer|claude-haiku-4-5-20251001-terse|claude-opus-4-5-20251101-terse|grok-4.20-0309-non-reasoning-satisficer|grok-4.20-0309-reasoning-cost_min,120,0.8916666666666667
+invalid,31,LLM-grok-4.20-0309-non-reasoning-reward_max,19,0.85,5,claude-haiku-4-5-20251001-satisficer|claude-haiku-4-5-20251001-terse|claude-opus-4-5-20251101-terse|grok-4.20-0309-non-reasoning-satisficer|grok-4.20-0309-reasoning-cost_min,120,0.8833333333333333
+invalid_fallback_only,30,none,19,0.8552631578947368,5,claude-haiku-4-5-20251001-satisficer|claude-haiku-4-5-20251001-terse|claude-opus-4-5-20251101-terse|grok-4.20-0309-non-reasoning-satisficer|grok-4.20-0309-reasoning-cost_min,120,0.8916666666666667

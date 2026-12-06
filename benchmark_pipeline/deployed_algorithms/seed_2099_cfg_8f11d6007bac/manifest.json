@@ -1,0 +1,27 @@
+{
+  "artifact_class": "demo_input",
+  "bundle_id": "f7eb5641e7112cb027f0f66c4c688b35b322acc5e9880eb743f6cde59bfc4581",
+  "data_source": "demo_synthetic",
+  "dataset_id": "f7eb5641e7112cb027f0f66c4c688b35b322acc5e9880eb743f6cde59bfc4581",
+  "demo_input_file_checksums": {
+    "deployed_algorithm_registry.csv": "d06fc32279e9179033cbfaa11c61b37011c8cf42ac2ddf76272a6c09fa495a53",
+    "scheduling/candidate_actions.csv": "7d167855eb1e88de5e44f25bcb50639efb3c7d6280c6f4d6cc8db0340f1ac1fc",
+    "scheduling/matched_deployment_actions.csv": "e11a7345ba22c674be3a3384d680e6b5f27ca7f43b7f316aa20dc975d330a904",
+    "scheduling/shifted_deployment_actions.csv": "e6d63574e54dc5d0bfb5808bf96d8d899da633defd537a62515487eaf344ea51",
+    "subset/candidate_actions.csv": "4ef3c33cb46dbc25af48267ea133feea05917d7c058c031bc7ecd9660a166e11",
+    "subset/matched_deployment_actions.csv": "69201d4a59eb168621ec5a5f421ec6531709eea88e849137c770295311a8fe46",
+    "subset/shifted_deployment_actions.csv": "6f8f86b90c04693283d9ea57ee73fd4eee7349b936ef5ab5e9ace8c3cff6577a"
+  },
+  "demo_warning": "DEMO_ONLY -- SYNTHETIC demo_synthetic data. NOT paper-eligible and NOT an official seed-2099 scientific result. For rehearsing the ingestion/analysis pipeline only; never use these numbers as paper evidence.",
+  "deterministic": true,
+  "full_config_hash": "8f11d6007bac9374d14de170bfe78e29bce7b9c9907562691d1278b47af1d67e",
+  "input_zip_sha256": "6db5a7919e6064847f7bf587a628d31998f473f0ec23ca0b8933be5c306bd362",
+  "maintained_static_demo_input": true,
+  "not_paper_eligible": true,
+  "note": "DEMO_ONLY_deployed_algorithm -- not paper-eligible; not an official seed_2099_cfg_8f11d6007bac result",
+  "official_result": false,
+  "paper_eligible": false,
+  "population_type": "deployed_algorithm",
+  "run_id": "seed_2099_cfg_8f11d6007bac",
+  "schema_version": 1
+}

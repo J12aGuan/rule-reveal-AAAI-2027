@@ -1,0 +1,34 @@
+{
+  "scheduling": {
+    "outside_family": {
+      "count": 4,
+      "median_novelty": 0.75,
+      "flagged_percentage": 0.0,
+      "accepted_mae": 0.0396928609722222,
+      "flagged_mae": null
+    },
+    "in_library_family": {
+      "count": 4,
+      "median_novelty": 0.0,
+      "flagged_percentage": 0.0,
+      "accepted_mae": 0.0,
+      "flagged_mae": null
+    }
+  },
+  "subset": {
+    "outside_family": {
+      "count": 4,
+      "median_novelty": 0.75,
+      "flagged_percentage": 0.0,
+      "accepted_mae": 0.08268238136111111,
+      "flagged_mae": null
+    },
+    "in_library_family": {
+      "count": 4,
+      "median_novelty": 0.0,
+      "flagged_percentage": 0.0,
+      "accepted_mae": 0.0,
+      "flagged_mae": null
+    }
+  }
+}
