@@ -61,7 +61,9 @@ llm_october_repeats/       the 28 October 2026 repeats: every call with its
 camera_ready/              the scripts that turn the result tables into the
                            table bodies printed in the paper, those bodies,
                            and Figures 1 and 2 as printed, each with its
-                           source data and the script that draws it
+                           source data and the script that draws it; the
+                           pipeline schematic of the Technical Supplement
+                           (schematic/) and its script
 tools/make_sha256sums.py   regenerates ../SHA256SUMS after any edit
 tools/make_working_root.py unpacks the regenerated store into the folder
                            layout the analysis scripts read
@@ -205,6 +207,12 @@ saying that the table it once held was replaced by the 28 October repeats
    of the pipeline's Figure 2 source data with the values of
    `llm_invalid_rule/results/n3_invalid/agents.csv`. Each header gives the
    arguments.
+
+   `python3 -I camera_ready/scripts/make_schematic.py out/` writes the
+   pipeline schematic of the Technical Supplement, which is also the image at
+   the top of the main `README.md`. It draws no data, and its two files are
+   identical to those in `camera_ready/schematic/` under the same plotting
+   library.
 
 ## The October 2026 repeats
 
