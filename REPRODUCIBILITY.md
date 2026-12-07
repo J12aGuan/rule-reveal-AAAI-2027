@@ -56,7 +56,7 @@ scheduling actions are not resolved identically on every CPU architecture:
 on x86-64 the core-matrix payload checksum and the tie-structure checksum
 differ from the values in `EXPECTED_RESULTS.json` (recorded on Apple
 silicon), §6 ends with exit code 3, and bundle 07 declines the historical
-witness. See "Reproducibility, stated precisely" in `README.md` and
+witness. See "Platforms" under "Reproducing the paper" in `README.md` and
 "Platform differences in exact ties" in `post_review/README.md`. Windows is
 not supported natively; use WSL.
 

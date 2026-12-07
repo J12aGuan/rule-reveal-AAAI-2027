@@ -162,6 +162,16 @@ bash setup_env.sh              # checks the Python version, creates .venv, insta
 source .venv/bin/activate
 ```
 
+`setup_env.sh` ends with the line `environment ready: 3.14.0 2.3.5 2.3.3 1.16.3 1.9.0`
+(Python, numpy, pandas, scipy and scikit-learn). If your system Python is not
+3.12 to 3.14, one way to get the tested interpreter is
+[uv](https://docs.astral.sh/uv/):
+
+```bash
+uv python install 3.14.0
+PYTHON="$(uv python find 3.14.0)" bash setup_env.sh
+```
+
 If you have the archive of this package instead of a clone, unpack it and
 verify its members first with `shasum -a 256 -c SHA256SUMS`. That file is
 written when the archive is built and is not tracked in Git.
@@ -182,10 +192,14 @@ python3 -I camera_ready/scripts/draw_figures_print_size.py \
     --fig2-data camera_ready/figure2/fig_outoflibrary_source_data.json --out out/
 ```
 
-The table files written to `out/` are identical to
-`camera_ready/table_bodies/`, and the two figure PDFs are identical to those
-in `camera_ready/figure1/` and `camera_ready/figure2/` under the pinned
-plotting library (matplotlib 3.10.9).
+The table files written to `out/` are byte-identical to
+`camera_ready/table_bodies/`. The two figures draw exactly the same picture as
+those in `camera_ready/figure1/` and `camera_ready/figure2/` under the pinned
+plotting library (matplotlib 3.10.9): rendered, they match pixel for pixel,
+although the PDF bytes can differ between machines because the compressed
+streams differ. To check that a figure draws its source data, run
+`python3 -I tools/check_figure_drawing.py fig1 out/fig_efficiency.pdf camera_ready/figure1/fig_efficiency_source_data.json`
+(and the same with `fig2`; it needs PyMuPDF).
 
 ### Select a suite for your own agents
 
@@ -236,12 +250,12 @@ regenerated artifacts:
 
 | Step | Approx. time |
 | :-- | :-- |
-| Environment setup (network required once) | 3–5 min |
+| Environment setup (network required once) | 3 to 5 min |
 | Seed generation, freeze and persist | ~6 min |
 | Core Generated_Input, including learned-agent training and tie structure | ~20 min |
 | Deployed and language-model Generated_Input | ~2 min |
-| Official Output generation (generate-all and bundles 01–07) | ~30–50 min |
-| Full offline test suite | 25–40 min |
+| Official Output generation (generate-all and bundles 01 to 07) | ~30 to 50 min |
+| Full offline test suite | 25 to 40 min |
 
 ## Reproducing the paper
 
@@ -254,7 +268,7 @@ regenerated artifacts:
 | Leave-one-family-out, library size, distance to the library, score aliasing; an independent second implementation of the selector analyses | `post_review/family_library_analyses/` |
 | Language-model values under the stated invalid-action rule | `post_review/llm_invalid_rule/` |
 | Language-model repeats of 28 October 2026, every call with its raw reply | `post_review/llm_october_repeats/` |
-| Menu banks, agent populations, experiment grid and the deliverables of the submitted paper (Output bundles 01–07) | [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md), sections 3 to 10 |
+| Menu banks, agent populations, experiment grid and the deliverables of the submitted paper (Output bundles 01 to 07) | [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md), sections 3 to 10 |
 | Every statement added after review, with its result file and script | [`post_review/STATEMENT_MAP.md`](post_review/STATEMENT_MAP.md) |
 
 The pipeline (`benchmark_pipeline/`, `agent_runner/`) is the one submitted for
@@ -283,9 +297,9 @@ not by the pipeline.
 <br>
 
 The current default does not reproduce the paper's three tie-sensitive
-scheduling ratios (it yields 2.09 / 113.5 / 53.7–237.5). The preserved,
+scheduling ratios (it yields 2.09 / 113.5 / 53.7 to 237.5). The preserved,
 fingerprint-bound historical tie witness reproduces them (2.02 / 112.3 /
-53.2–233.8) through the same downstream computation, with every differing
+53.2 to 233.8) through the same downstream computation, with every differing
 action proven exactly co-optimal; Output bundle 07 recomputes and reports
 this. All other paper claims regenerate from the current default.
 
@@ -390,7 +404,7 @@ run-scoped store with four categories (full contract in `DOCUMENTATION.md`):
 | `Seed/` | The frozen menu banks (deterministic from a seed) | not shipped; you generate it (`REPRODUCIBILITY.md` §3) |
 | `Collected_Input/` | Externally observed evidence that cannot be regenerated (the language-model collection and its original response cache) | **preserved evidence, shipped** |
 | `Generated_Input/` | Deterministic derivations from Seed and Collected_Input (agent matrices, tie-possibility record) | not shipped; you generate it (§5) |
-| `Output/` | The paper deliverables (bundles 01–07) | not shipped; you generate it (§7) |
+| `Output/` | The paper deliverables (bundles 01 to 07) | not shipped; you generate it (§7) |
 
 ## Documentation
 
