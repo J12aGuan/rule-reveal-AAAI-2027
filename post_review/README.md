@@ -195,11 +195,13 @@ saying that the table it once held was replaced by the 28 October repeats
        --fig2-data camera_ready/figure2/fig_outoflibrary_source_data.json --out out/
    ```
 
-   The table files written to `out/` are identical to
-   `camera_ready/table_bodies/`, and the two figure PDFs are identical to
-   `camera_ready/figure1/fig_efficiency.pdf` and
+   The table files written to `out/` are byte-identical to
+   `camera_ready/table_bodies/`, and the two figure PDFs draw the same
+   picture as `camera_ready/figure1/fig_efficiency.pdf` and
    `camera_ready/figure2/fig_outoflibrary.pdf` under the pinned plotting
-   library (matplotlib 3.10.9). The two source-data files themselves come
+   library (matplotlib 3.10.9). Rendered, they match pixel for pixel; the
+   PDF bytes can differ between machines because the compressed streams
+   differ. The two source-data files themselves come
    from the parent pipeline's Output bundle 02: `make_fig1_source_data.py`
    collects the Figure 1 values (budget curves, and the wrong-regime ratios
    of `family_library_analyses/J3/`, checked against the bundle's canonical
@@ -210,9 +212,9 @@ saying that the table it once held was replaced by the 28 October repeats
 
    `python3 -I camera_ready/scripts/make_schematic.py out/` writes the
    pipeline schematic of the Technical Supplement, which is also the image at
-   the top of the main `README.md`. It draws no data, and its two files are
-   identical to those in `camera_ready/schematic/` under the same plotting
-   library.
+   the top of the main `README.md`. It draws no data, and its two files
+   render pixel for pixel like those in `camera_ready/schematic/` under the
+   same plotting library.
 
 ## The October 2026 repeats
 
