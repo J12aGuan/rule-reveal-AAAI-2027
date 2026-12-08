@@ -23,7 +23,7 @@ another section is named. `SA` abbreviates
 
 | Statement | Result file | Written by |
 |---|---|---|
-| Leave-one-family-out: removed, intact, size-matched, library mean, recalibrated abstention; unweighted selector and regret-vector readout; finer family folds | `FL/N1/family_exclusion.csv`, `FL/N1/family_exclusion_aggregate.csv`; family definitions in `FL/N0/family_registry.csv`, `FL/N0/fold_eligibility.csv` (the registry also shows that the one learned scheduling test agent is an outside-family agent of the original split, so the 55 represented-family agents are 9 + 46); removal masks in `FL/N1/library_masks.csv` | `FL/scripts/n1_family_exclusion.py`, `n1_aggregate.py`, `n0_registry_evidence.py` |
+| Leave-one-family-out: removed, intact, size-matched, library mean, recalibrated abstention; unweighted selector and regret-vector readout; finer family folds | `FL/N1/family_exclusion.csv`, `FL/N1/family_exclusion_aggregate.csv`; family definitions in `FL/N0/family_registry.csv`, `FL/N0/fold_eligibility.csv` (the registry also shows that the one learned scheduling test agent is an outside-family agent of the original split, so the 55 represented-family agents are 9 + 46); removal masks in `FL/N1/library_masks.csv` | `FL/scripts/n1_family_exclusion.py`, `n1_aggregate.py`, `n0_registry_evidence.py`; body of main Table 2 (matched deployment, threshold and linear families) by `camera_ready/scripts/make_tables.py` |
 | Fixed-suite variant | `FL/N1/family_exclusion_fixed_suite.csv` | `FL/scripts/n1_fixed_suite.py` |
 | Library size (20 random subsets per size) | `FL/N2/library_size.csv`, `FL/N2/library_size_long.csv`, `FL/N2/library_size_masks.csv` | `FL/scripts/n2_size_proximity.py`, `n2_post.py` |
 | Median and 90th-percentile regret distance to the nearest reference agent | `FL/N2/proximity_summary.csv`, `FL/N2/nearest_deployment_distance.csv` | `FL/scripts/n2_size_proximity.py` and `n2_post.py` (distances), `n2_proximity_j2folds.py` (summary) |
@@ -78,8 +78,8 @@ given so that the value can be found without running anything.
 | Three additional Anthropic configurations (mean regret 0.97, error 0.91 against 0.90 for the library mean) and the personas of the seven additional signatures | `llm_invalid_rule/results/n3_invalid/supplement_llm_checks.csv` | `n3_supplement_llm_checks.py` |
 | October repeats: 16,496 recorded decisions and 17.8 million tokens over all calls | `llm_october_repeats/token_tally.csv`, `provenance_calls_fresh.csv` | `FL/scripts/token_tally.py` |
 | Timing of the October calls (the seven repeats of a cell span a median of two seconds; 29-minute run) | `llm_october_repeats/protocol_deviations.md`, timestamps in `provenance_calls_fresh.csv` | `FL/scripts/n3_protocol_notes.py` |
-| Figure 2 with corrected language-model values | `camera_ready/figure2/fig_outoflibrary_source_data.json`, `fig_outoflibrary_changes.json` | `camera_ready/scripts/render_fig2_camera_ready.py` (source data); `camera_ready/scripts/draw_figures_print_size.py` (the drawing printed in the paper) |
-| Figure 1 (values unchanged from the submitted paper; redrawn at print size) | `camera_ready/figure1/fig_efficiency_source_data.json` | `camera_ready/scripts/make_fig1_source_data.py` (source data); `camera_ready/scripts/draw_figures_print_size.py` (drawing) |
+| Figure 2 with corrected language-model values | `camera_ready/figure2/fig_outoflibrary_source_data.json`, `fig_outoflibrary_changes.json` | `camera_ready/scripts/render_fig2_camera_ready.py` (source data); `camera_ready/scripts/draw_figures.py` (the drawing printed in the paper) |
+| Figure 1 (values unchanged from the submitted paper) | `camera_ready/figure1/fig_efficiency_source_data.json` | `camera_ready/scripts/make_fig1_source_data.py` (source data); `camera_ready/scripts/draw_figures.py` (the drawing printed in the paper) |
 
 ## Numbers that come from the submitted pipeline
 

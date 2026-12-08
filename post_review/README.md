@@ -190,18 +190,19 @@ saying that the table it once held was replaced by the 28 October repeats
    python3 -I camera_ready/scripts/make_tables2.py . llm_invalid_rule out/
    python3 -I camera_ready/scripts/make_tables3.py selector_analyses/results/rebuttal_20261027 out/
    python3 -I camera_ready/scripts/merge_cross.py out/
-   python3 -I camera_ready/scripts/draw_figures_print_size.py \
-       --fig1-data camera_ready/figure1/fig_efficiency_source_data.json \
-       --fig2-data camera_ready/figure2/fig_outoflibrary_source_data.json --out out/
+   python3 -I camera_ready/scripts/draw_figures.py --out out/ \
+       --efficiency-data camera_ready/figure1/fig_efficiency_source_data.json \
+       --novelty-data camera_ready/figure2/fig_outoflibrary_source_data.json
    ```
 
    The table files written to `out/` are byte-identical to
-   `camera_ready/table_bodies/`, and the two figure PDFs draw the same
-   picture as `camera_ready/figure1/fig_efficiency.pdf` and
-   `camera_ready/figure2/fig_outoflibrary.pdf` under the pinned plotting
-   library (matplotlib 3.10.9). Rendered, they match pixel for pixel; the
-   PDF bytes can differ between machines because the compressed streams
-   differ. The two source-data files themselves come
+   `camera_ready/table_bodies/` (`main_cross_selector.tex` and
+   `main_family_removal.tex` are the bodies of Tables 1 and 2 of the paper),
+   and the two figure PDFs draw the same picture as
+   `camera_ready/figure1/fig_efficiency.pdf` and
+   `camera_ready/figure2/fig_outoflibrary.pdf`: with the same font files
+   their uncompressed page content is identical, while the PDF bytes can
+   differ between machines (see "Figures" below). The two source-data files themselves come
    from the parent pipeline's Output bundle 02: `make_fig1_source_data.py`
    collects the Figure 1 values (budget curves, and the wrong-regime ratios
    of `family_library_analyses/J3/`, checked against the bundle's canonical
@@ -271,46 +272,63 @@ regenerated table differed from the shipped one.
 
 ## Figures
 
-The AAAI formatting rules ask for lettering of at least nine points inside
-figures, a contrast ratio above 4.5:1, and figures that can be read when
-printed in greyscale. The pipeline draws Figures 1 and 2 on a canvas wider
-than the page, so that in the submitted paper they were scaled down and their
-lettering was printed at 4 to 7 pt. For the final paper
-`camera_ready/scripts/draw_figures_print_size.py` draws the same values on a
-canvas exactly as wide as the text block (7.0 in), so the files are placed at
-their natural size and every label is printed at 9 pt or more. The script
-stops if a label is smaller than 9 pt or leaves the canvas. What is drawn is
-unchanged: the same series, points, bands, counts, means, standard errors and
-thresholds. The presentation differs as follows.
+Figures 1 and 2 of the paper are drawn by `camera_ready/scripts/draw_figures.py`
+from the two source-data files, with ReportLab (5.0.0 among the pinned
+packages). The AAAI formatting rules ask for lettering of at least nine points
+inside figures, a contrast ratio above 4.5:1, and figures that can be read
+when printed in greyscale. The canvas is exactly as wide as the text block
+(7.0 in), so the files are placed at their natural size, and the script stops
+if a label is smaller than 9 pt or leaves the canvas. The three colours used
+for lettering and lines have a contrast with white of more than 7:1, and the
+curves of a panel differ in line style and marker as well as in colour.
 
-* No label is written in a data colour; the orange and the grey are darker
-  (contrast with white 4.9:1 and 5.1:1; the blue is unchanged at 5.2:1).
-* Figure 1: panels (a) and (b) share one vertical axis; decade ticks are
-  written out (0.0001 rather than a power of ten with a small exponent);
-  line markers sit at B = 1, 2, 4, 8, 16 while the lines still pass through
-  every budget from 1 to 16; the two lines of panel (c) are solid and have
-  different markers (filled squares, open circles), so that the parity line
-  is the only dashed line of the panel.
-* Figure 2: one bubble-size scale for both domains instead of one per domain
-  (area is linear in the count, as before); the count is printed above each
-  bubble; the three risk curves are labelled at their right ends and have
-  three different line styles; the separate legends are gone because rows,
-  columns and curves are labelled directly.
+* Figure 1: panels A and B plot the residual ambiguity of random selection
+  (mean of 100 suites, with a band of one standard error), unweighted
+  selection and RuleReveal at every budget from 1 to 16 under shifted
+  deployment weights, on one logarithmic scale for both panels, with markers
+  at 4, 8 and 16 menus. Panel C plots, at 4, 8 and 16 menus, the ambiguity
+  left by the matched-weight suite divided by that left by the shifted-weight
+  suite, both under shifted weights.
+* Figure 2: panel A is a table of counts. For each population it prints how
+  many agents differ from their closest reference on 0, 1, ..., 8 of the eight
+  menus (signature novelty times eight), a rule at the calibrated cutoff, and
+  the number of agents accepted. Panel B plots the mean absolute error of the
+  accepted agents against the share accepted, at each distinct acceptance
+  level, with whiskers of one standard error where two or more agents are
+  accepted.
+
+The lettering is Arial, embedded as TrueType subsets; there is no Type 3 and
+no CID font, so these two files need no conversion to outlines. The script
+looks for Arial in its usual place on macOS and Windows and for Liberation
+Sans on Linux; `--regular` and `--bold` name other font files. With Arial, the
+page content of both files is byte for byte the content of the figures
+embedded in the paper's PDF (checked with the copies here, drawn on Windows
+with ReportLab 5.0.0). The bytes of a whole file also depend on the font file
+it embeds, so they can differ between machines.
 
 `tools/check_figure_drawing.py fig1|fig2 <figure.pdf> <source data.json>`
-reads the vector paths of a figure PDF and checks that every plotted point,
-every corner of a shaded band, every end of a mean and standard-error bar and
-every bubble (position, and area against count) equals the source data. It
-passes for the redrawn figures here and for the drawings of the submitted
-plotting code (Figure 1 of the submitted paper, and the file that
-`render_fig2_camera_ready.py` writes as `fig_outoflibrary_pipeline_style.pdf`),
-and it fails when a value in the source data is altered.
+checks a figure PDF against its source data without using the drawing script.
+It locates every axis by its frame and tick marks, fits the map from data to
+page coordinates to the tick marks and the numbers printed beside them, and
+then requires every vertex of every curve, every corner of the shaded bands,
+every marker and every whisker to equal the source value through that map
+(largest distance for the two files here: 0.0001 pt). It also checks that
+legend entries and the labels beside the curves name the right series, and it
+recomputes every count, every "accepted n of N" and the position of the cutoff
+rule in panel A of Figure 2 from the per-agent rows. It passes for the two
+files here and fails when a value in the source data is altered.
 
-The figure files in the paper have their text converted to outlines, because
-the formatting rules do not accept the CID fonts that the plotting library
-embeds. `tools/outline_fonts.py <in.pdf> <out.pdf>` does the conversion and
-checks that the page size is unchanged and that no font remains; the drawing
-itself is not altered. The copies in `camera_ready/figure1/` and
-`camera_ready/figure2/` are the output before this conversion and still embed
-the plotting library's fonts. Both tools need PyMuPDF, which is not among the
-pipeline's requirements.
+The submitted paper's figures were drawn by the pipeline's own plotting code
+on a canvas wider than the page, so that their lettering was printed at 4 to
+7 pt; `render_fig2_camera_ready.py` still writes Figure 2 in that style, as
+`fig_outoflibrary_pipeline_style.pdf`, when it rebuilds the source data. The
+values are the same. The present Figure 2 shows the novelty of each population
+as counts in a table where the submitted figure used bubbles.
+
+The schematic of the Technical Supplement is drawn with the plotting library
+(matplotlib 3.10.9), whose PDF output embeds CID fonts, which the formatting
+rules do not accept. `tools/outline_fonts.py <in.pdf> <out.pdf>` converts the
+text of such a file to outlines and checks that the page size is unchanged and
+that no font remains; the drawing itself is not altered. The copy in
+`camera_ready/schematic/` is the output before this conversion. Both tools
+need PyMuPDF, which is not among the pipeline's requirements.

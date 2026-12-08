@@ -107,7 +107,7 @@ per domain.
 Held-out error by selector at eight menus: mean absolute error in mean
 deployment regret, ×10⁻³, with each selector's menus scored by the same
 nearest-action-signature predictor. Bold marks the lowest error in each column
-of a block (the library mean uses no menus and is given for scale).
+of a block.
 
 | Selector | Subset, matched | Subset, shifted | Scheduling, matched | Scheduling, shifted |
 | :-- | --: | --: | --: | --: |
@@ -119,35 +119,55 @@ of a block (the library mean uses no menus and is given for scale).
 | *k*-center diversity | 13.82 | 7.04 | 1.33 | 1.26 |
 | Facility location | 3.38 | 8.17 | 1.63 | 1.64 |
 | Random (mean of 100) | 5.51 | 7.23 | 1.91 | 2.24 |
-| Library mean (no menus) | 99.93 | 73.56 | 93.62 | 118.49 |
-| *All test agents, including outside-family (60 / 61)* | | | | |
+| *All test agents, with outside-family (60 / 61)* | | | | |
 | RuleReveal | 12.91 | 16.55 | 19.15 | 26.12 |
 | Unweighted disagreement | 11.86 | **14.67** | **15.43** | **19.41** |
 | Score-profile coreset | **11.75** | 15.17 | 19.36 | 26.17 |
+| Maximum average regret | 24.91 | 17.83 | 17.45 | 20.95 |
+| *k*-center diversity | 20.97 | 18.14 | 18.70 | 23.43 |
+| Facility location | 11.85 | 16.36 | 19.83 | 26.86 |
+| Random (mean of 100) | 14.69 | 18.55 | 19.24 | 24.74 |
 
-This is Table 1 of the paper (the library-mean row is printed in the
-Technical Supplement). Its source is
+This is Table 1 of the paper. Its source is
 [`post_review/camera_ready/table_bodies/main_cross_selector.tex`](post_review/camera_ready/table_bodies/main_cross_selector.tex),
 written from
 `post_review/selector_analyses/results/rebuttal_20261027/cross_selector_summary.csv`.
 
+What happens when a family is missing from the library: mean absolute error on
+the same test agents of that family, under matched deployment at eight menus,
+in regret units. "Random" removes as many reference agents as the family has,
+chosen at random (mean of ten draws); "Removed" excludes the family before the
+suite is selected and the cutoff calibrated.
+
+| Domain | Family | Test agents | Intact library | Random removal | Family removed |
+| :-- | :-- | --: | --: | --: | --: |
+| Subset | Threshold | 12 | .0027 | .0022 | .0217 |
+| | Linear | 44 | .0024 | .0170 | .0683 |
+| Scheduling | Threshold | 9 | .0001 | .0001 | .1898 |
+| | Linear | 46 | .0014 | .0245 | .0550 |
+
+This is Table 2 of the paper
+([`main_family_removal.tex`](post_review/camera_ready/table_bodies/main_family_removal.tex)
+in the same folder, written from
+`post_review/family_library_analyses/N1/family_exclusion.csv`).
+
 <p align="center">
   <img src="post_review/camera_ready/figure1/fig_efficiency.png" width="860"
-       alt="Figure 1 of the paper. Panels (a) and (b): residual ambiguity under shifted deployment weights falls as the menu budget grows from 1 to 16, for random selection, unweighted disagreement and RuleReveal, in subset selection and in scheduling. Panel (c): the wrong-regime penalty ratio at budgets 4, 8 and 16 for both domains.">
+       alt="Figure 1 of the paper. Panels A and B: residual ambiguity under shifted deployment weights falls as the suite grows from 1 to 16 menus, for random selection, unweighted selection and RuleReveal, in subset selection and in scheduling. Panel C: the ambiguity left by matched-weight selection divided by that left by shifted-weight selection, at 4, 8 and 16 menus, for both domains.">
 </p>
 
-**Figure 1.** Residual ambiguity under shifted deployment weights as the menu
-budget grows (lower is better), and (c) the wrong-regime penalty: the cost of
-selecting with the weights of the other deployment regime.
+**Figure 1.** Reference pairs left unresolved as the test budget grows, under
+shifted deployment weights (A, B; lower is better), and the cost of selecting
+with matched weights when the workload is shifted (C).
 
 <p align="center">
   <img src="post_review/camera_ready/figure2/fig_outoflibrary.png" width="860"
-       alt="Figure 2 of the paper. Panel (a): signature novelty of each population of agents, with the calibrated abstention thresholds. Panel (b): mean absolute error of accepted agents against coverage as the novelty threshold varies.">
+       alt="Figure 2 of the paper. Panel A: for each population of agents, how many agents differ from the closest reference on 0 to 8 of the eight menus, with the calibrated cutoff and the number of agents accepted. Panel B: mean absolute error of the accepted agents against the share of agents accepted, for the external subset solvers, the external scheduling solvers and the language-model agents.">
 </p>
 
-**Figure 2.** Signature novelty by population with the calibrated abstention
-thresholds (a), and accepted-agent error against coverage (b), under matched
-deployment at eight menus.
+**Figure 2.** Signature mismatches on the matched eight-menu suite by
+population, with the calibrated cutoff (A), and prediction error as more
+agents are accepted (B).
 
 ## Quick start
 
@@ -187,17 +207,20 @@ python3 -I camera_ready/scripts/make_tables.py  . llm_invalid_rule out/
 python3 -I camera_ready/scripts/make_tables2.py . llm_invalid_rule out/
 python3 -I camera_ready/scripts/make_tables3.py selector_analyses/results/rebuttal_20261027 out/
 python3 -I camera_ready/scripts/merge_cross.py out/
-python3 -I camera_ready/scripts/draw_figures_print_size.py \
-    --fig1-data camera_ready/figure1/fig_efficiency_source_data.json \
-    --fig2-data camera_ready/figure2/fig_outoflibrary_source_data.json --out out/
+python3 -I camera_ready/scripts/draw_figures.py --out out/ \
+    --efficiency-data camera_ready/figure1/fig_efficiency_source_data.json \
+    --novelty-data camera_ready/figure2/fig_outoflibrary_source_data.json
 ```
 
 The table files written to `out/` are byte-identical to
-`camera_ready/table_bodies/`. The two figures draw exactly the same picture as
-those in `camera_ready/figure1/` and `camera_ready/figure2/` under the pinned
-plotting library (matplotlib 3.10.9): rendered, they match pixel for pixel,
-although the PDF bytes can differ between machines because the compressed
-streams differ. To check that a figure draws its source data, run
+`camera_ready/table_bodies/`. The two figures are drawn with ReportLab (among
+the pinned packages) in Arial. The script looks for Arial in its usual place
+on macOS and Windows and for Liberation Sans on Linux; `--regular` and
+`--bold` name other font files. With Arial, the drawing instructions of both
+PDFs (their uncompressed page content) are byte for byte those of the figures
+in the paper. The PDF files as a whole can differ between machines, because
+the embedded font data and the compressed streams differ. To check that a
+figure draws its source data, run
 `python3 -I tools/check_figure_drawing.py fig1 out/fig_efficiency.pdf camera_ready/figure1/fig_efficiency_source_data.json`
 (and the same with `fig2`; it needs PyMuPDF).
 
@@ -262,7 +285,7 @@ regenerated artifacts:
 | What | Where |
 | :-- | :-- |
 | Figures 1 and 2 as printed, with source data and drawing script | `post_review/camera_ready/figure1/`, `figure2/`, `scripts/` |
-| Bodies of Table 1 and of the supplement's tables | `post_review/camera_ready/table_bodies/` |
+| Bodies of Tables 1 and 2 and of the supplement's tables | `post_review/camera_ready/table_bodies/` |
 | The pipeline schematic at the top of this page (a figure of the Technical Supplement) | `post_review/camera_ready/schematic/`, drawn by `scripts/make_schematic.py` |
 | One predictor on the suites of seven selectors; separated deployment samples; candidate-bank and mixture controls; cutoff audit | `post_review/selector_analyses/` |
 | Leave-one-family-out, library size, distance to the library, score aliasing; an independent second implementation of the selector analyses | `post_review/family_library_analyses/` |

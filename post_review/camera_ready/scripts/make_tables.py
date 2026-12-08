@@ -44,12 +44,12 @@ def block(B, pop, ro, selectors=SEL, libmean=True, bold=True):
         lines.append(row('Library mean (no menus)', [mae(B, pop, ro, 'library_mean', d, t) for d, t in CELLS]))
     return lines
 
-# ---- main-paper table
-L = []
-L += block(8, 'represented_family_test', 'action_signature')
+# ---- main-paper Table 1: the seven selectors on both test populations (bold: lowest of the seven)
+L = [r'\multicolumn{5}{@{}l}{\emph{Represented-family test agents (56 / 55)}} \\']
+L += block(8, 'represented_family_test', 'action_signature', libmean=False)
 L.append(r'\midrule')
-L.append(r'\multicolumn{5}{@{}l}{\emph{All test agents, including outside-family (60 / 61)}} \\')
-L += block(8, 'all_original_test', 'action_signature', selectors=SEL[:3], libmean=False)
+L.append(r'\multicolumn{5}{@{}l}{\emph{All test agents, with outside-family (60 / 61)}} \\')
+L += block(8, 'all_original_test', 'action_signature', libmean=False)
 w('main_cross_selector.tex', '\n'.join(L))
 
 # ---- supplement: full cross-selector, both readouts, three strata
@@ -128,6 +128,19 @@ for d in ['subset', 'scheduling']:
             accs = f"{int(float(acc))}/{n}" if acc not in ('', None) and ex['calibration_status'] == 'ok' else '--'
             L.append(f"{d.capitalize()} & {family} & {t} & {n} & {ex['library_size']} & {fx(ex['mae_family'])} & {fx(it['mae_family'])} & {fx(smm) if smm is not None else '--'} ({len(sm)}) & {accs} & {fx(ex['accepted_mae_family']) if accs != '--' else '--'} & {fx(ex['abstained_mae_family']) if accs != '--' else '--'} & status={ex['calibration_status']} tau={ex['tau']} cal={ex['calibration_n']} gt005={ex['accepted_err_gt_005_family']} \\\\")
 w('supp_lofo_raw.txt', '\n'.join(L))
+
+# ---- main-paper Table 2: matched deployment, the two families that have more than one test agent
+# (columns: domain, family, test agents, intact library, mean of the size-matched random removals, family removed)
+L = []
+for d in ['subset', 'scheduling']:
+    for family, lab in [('latent_threshold', 'Threshold'), ('linear_utility', 'Linear')]:
+        g = lambda cond: [r for r in fe if r['domain'] == d and r['regime'] == 'matched' and r['family'] == family and r['fold_type'] == 'broad' and r['selector'] == 'rulereveal_direct' and r['readout'] == 'action' and r['condition'].startswith(cond)]
+        ex, it, sm = g('excluded')[0], g('intact')[0], g('sizematched')
+        assert len(sm) == 10, (d, family, len(sm))
+        f4 = lambda v: f"{float(v):.4f}"[1:]
+        L.append(f"{d.capitalize() if lab == 'Threshold' else ''} & {lab} & {ex['n_test_family']} & {f4(it['mae_family'])} & {f4(statistics.fmean(float(r['mae_family']) for r in sm))} & {f4(ex['mae_family'])} \\\\")
+w('main_family_removal.tex', '\n'.join(L))
+
 fx_rows = rd(NP + '/N1/family_exclusion_fixed_suite.csv')
 for r in fx_rows:
     if r['readout'] == 'action' and r['selector'] == 'rulereveal_direct':

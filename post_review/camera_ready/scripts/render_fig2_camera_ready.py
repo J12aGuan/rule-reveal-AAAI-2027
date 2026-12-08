@@ -2,10 +2,11 @@
 once with the plotting code of the submitted pipeline.
 
 The figure printed in the paper is drawn from the source data written here by
-draw_figures_print_size.py (the same values, with lettering of at least 9 pt at
-the printed size). The drawing written by this script,
-fig_outoflibrary_pipeline_style.*, is kept as a check on that redraw: both can
-be compared with the source data by ../../tools/check_figure_drawing.py.
+draw_figures.py (the same values, with lettering of at least 9 pt at the
+printed size; ../../tools/check_figure_drawing.py compares that drawing with
+the source data). The drawing written by this script,
+fig_outoflibrary_pipeline_style.*, shows the same values in the style of the
+submitted paper's figure.
 
 Inputs
   1. figure2_source_data.json  -- the Figure 2 source data written by the
